@@ -1,0 +1,11 @@
+Test_ID,Water_Flow_Per_Panel_g_s,Total_Water_Flow_Both_Panels_g_s,Gamma_Per_Unit_Width_kg_m_s,Propane_Burner_HRR_kW,Exp_Net_Panel_Max_HRR_kW,Exp_Net_Panel_Heat_100s_kJ,Regime,Source
+Dry_Run1,0.00,0.00,0.00000,60.0,1041.6,47069,Dry_FreeBurn_Run1,trackC_deVries_Xin_Meredith_2011_IAFSS10_WetParallelPanels.pdf_p12_Fig10
+Dry_Run2,0.00,0.00,0.00000,60.0,938.6,,Dry_FreeBurn_Run2,trackC_deVries_Xin_Meredith_2011_IAFSS10_WetParallelPanels.pdf_p12_Fig10
+Dry_Run3,0.00,0.00,0.00000,60.0,834.7,,Dry_FreeBurn_Run3,trackC_deVries_Xin_Meredith_2011_IAFSS10_WetParallelPanels.pdf_p12_Fig10
+Dry_Run4,0.00,0.00,0.00000,60.0,746.6,,Dry_FreeBurn_Run4,trackC_deVries_Xin_Meredith_2011_IAFSS10_WetParallelPanels.pdf_p12_Fig10
+Wet_Run1,3.71,7.42,0.00608,60.0,539.4,16997,Subcritical_Rivulet_Wetting,trackC_deVries_Xin_Meredith_2011_IAFSS10_WetParallelPanels.pdf_p12_Fig10
+Wet_Run2,6.78,13.56,0.01111,60.0,252.0,12583,Subcritical_Rivulet_Wetting,trackC_deVries_Xin_Meredith_2011_IAFSS10_WetParallelPanels.pdf_p12_Fig10
+Wet_Run3,8.68,17.36,0.01423,60.0,122.2,4894,Subcritical_Rivulet_Wetting,trackC_deVries_Xin_Meredith_2011_IAFSS10_WetParallelPanels.pdf_p12_Fig10
+Wet_Run4,10.23,20.46,0.01677,60.0,155.9,4780,Subcritical_Rivulet_Wetting,trackC_deVries_Xin_Meredith_2011_IAFSS10_WetParallelPanels.pdf_p12_Fig10
+Wet_Run5,11.27,22.54,0.01848,60.0,59.4,3024,Supercritical_Near_Complete_Suppression,trackC_deVries_Xin_Meredith_2011_IAFSS10_WetParallelPanels.pdf_p12_Fig10
+Wet_Run6,13.46,26.92,0.02207,60.0,47.4,1979,Supercritical_Near_Complete_Suppression,trackC_deVries_Xin_Meredith_2011_IAFSS10_WetParallelPanels.pdf_p12_Fig10

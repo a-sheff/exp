@@ -1,0 +1,18 @@
+Parameter,Value,Unit,Source_Citation
+Reservoir_Volume,250,L,SH2IFT_H2_Jet_Gexcon.pdf slide 38
+Initial_Stagnation_Pressure,285,bar,SH2IFT_H2_Jet_Gexcon.pdf slide 38 (2.85E7 Pa)
+Initial_Stagnation_Temp,20.0,C,Ambient gaseous H2 blowdown
+Orifice_Diameter,6.0,mm,SH2IFT_H2_Jet_Gexcon.pdf slide 38 (0.006 m)
+Blowdown_Duration,120,s,SH2IFT_H2_Jet_Gexcon.pdf slides 38-39 (~2 min)
+Jet_Orientations,Horizontal (J90) and 45 deg downward,deg,"SH2IFT_H2_Jet_Gexcon.pdf slides 38, 40-46"
+Thermal_Diagnostics,Enclosure steel walls acting as plate thermometers + JETFLUXMETER & SIDEFLUXMETER (total & rad),kW/m2,"SH2IFT_H2_Jet_Gexcon.pdf slides 38, 42, 44, 46"
+H2_Abel_Noble_Covolume,0.00769,m3/kg,Real-gas EOS for high-pressure H2 choked flow
+H2_Heat_of_Combustion,120.0,MJ/kg,Standard LHV of H2
+Test_T9_Peak_MFR_Exp,13.6,kg/min,"Digitized from slide 39 (~0.227 kg/s, ~27.2 MW peak)"
+Test_T10_Peak_MFR_Exp,13.9,kg/min,"Digitized from slide 39 (~0.232 kg/s, ~27.8 MW peak)"
+Test_T9_Peak_Side_RadFlux_Exp,58.0,kW/m2,Digitized from slide 42 (T9-SIDEFLUXMETERr initial spike; ~32 kW/m2 sustained 5-25s)
+Test_T10_Peak_Side_RadFlux_Exp,40.0,kW/m2,Digitized from slide 44 (T10-SIDEFLUXMETERr initial spike; ~32 kW/m2 sustained 5-25s)
+Test_T13_Peak_Jet_TotalFlux_Exp,67.0,kW/m2,Digitized from slide 46 (T13 J90-2p JETFLUXMETERt peak at ~5s; ~42 kW/m2 at 20s)
+Test_T13_Peak_Side_TotalFlux_Exp,100.0,kW/m2,Digitized from slide 46 (T13 J90-2p SIDEFLUXMETERt peak ~80-100 kW/m2 at 5s)
+GL_Flame1_Length_Exp,17.4,m,SH2IFT_H2_Jet_Gexcon.pdf slide 12 (Ekoto et al. 2014; Flux=4.7 kW/m2)
+GL_Flame2_Length_Exp,45.9,m,SH2IFT_H2_Jet_Gexcon.pdf slide 12 (Ekoto et al. 2014; Flux=23.9 kW/m2)

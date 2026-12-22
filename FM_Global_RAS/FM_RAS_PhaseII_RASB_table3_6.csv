@@ -1,0 +1,6 @@
+Distance_cm,Heat_Flux_kW_m2,Coated_0deg_Rep1_s,Coated_0deg_Rep2_s,Coated_45deg_s,Uncoated_0deg_s
+113,8.15,17,16,33,167
+135,6.1,28,24,64,no_activation_600s
+150,5.0,36,34,94,no_activation_600s
+168,4.0,52,59,88,no_activation_600s
+193,3.0,110,135,234,no_activation_600s

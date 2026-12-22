@@ -1,0 +1,6 @@
+Sprinkler_ID,Metric,Unit,Test_1,Test_2,Test_3,Test_Average,FireFOAM_Model
+K14,1st_activation_time,s,47,50,40,45.7,42
+K14,Total_heads_activated,count,1,1,1,1.0,1
+K11.2,1st_activation_time,s,62,55,76,64.3,59
+K11.2,2nd_activation_time,s,100,97,111,102.7,117
+K11.2,Total_heads_activated,count,7,5,7,6.3,5

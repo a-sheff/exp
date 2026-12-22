@@ -1,0 +1,17 @@
+Case_ID,Scale,Specimen,Layers,Area_Ratio_Af_Ah,Void_Fraction,External_Flux_kW_m2,Water_Flux_g_m2_s,Exp_Dry_HRR_kW,Exp_Wet_HRR_kW,Exp_Knockdown_Slope_kJ_g,Reference
+BRI_Cone_w0p00,Bench_Cone_100mm,Japanese_Cedar_25mm,1,1.0,0.00,50.0,0.00,0.930,0.930,0.00,tierA_Noaki_Ohmiya_2012_AIJE_77_425_WaterFilmCone.pdf_p2_Table2_p4_Table5
+BRI_Cone_w4p42,Bench_Cone_100mm,Japanese_Cedar_25mm,1,1.0,0.00,50.0,4.42,0.930,0.690,5.43,tierA_Noaki_Ohmiya_2012_AIJE_77_425_WaterFilmCone.pdf_p2_Table2_p4_Table5
+BRI_Cone_w8p83,Bench_Cone_100mm,Japanese_Cedar_25mm,1,1.0,0.00,50.0,8.83,0.930,0.430,5.66,tierA_Noaki_Ohmiya_2012_AIJE_77_425_WaterFilmCone.pdf_p2_Table2_p4_Table5
+BRI_Cone_w13p25,Bench_Cone_100mm,Japanese_Cedar_25mm,1,1.0,0.00,50.0,13.25,0.930,0.200,5.51,tierA_Noaki_Ohmiya_2012_AIJE_77_425_WaterFilmCone.pdf_p2_Table2_p4_Table5
+BRI_Crib_6L_w00p00,Wood_Crib_900mm,Japanese_Cedar_30x40x900mm,6,8.1,0.68,0.0,0.00,624.8,624.8,0.00,tierA_Noaki_Ohmiya_2015_AIJE_80_481_WoodCribs.pdf_p3_Table2_p5_Fig8
+BRI_Crib_6L_w15p75,Wood_Crib_900mm,Japanese_Cedar_30x40x900mm,6,8.1,0.68,0.0,15.75,624.8,393.5,18.13,tierA_Noaki_Ohmiya_2015_AIJE_80_481_WoodCribs.pdf_p3_Table2_p5_Fig8
+BRI_Crib_6L_w31p50,Wood_Crib_900mm,Japanese_Cedar_30x40x900mm,6,8.1,0.68,0.0,31.50,624.8,267.9,13.99,tierA_Noaki_Ohmiya_2015_AIJE_80_481_WoodCribs.pdf_p3_Table2_p5_Fig8
+BRI_Crib_6L_w47p25,Wood_Crib_900mm,Japanese_Cedar_30x40x900mm,6,8.1,0.68,0.0,47.25,624.8,0.0,16.33,tierA_Noaki_Ohmiya_2015_AIJE_80_481_WoodCribs.pdf_p3_Table2_p5_Fig8
+BRI_Crib_9L_w00p00,Wood_Crib_900mm,Japanese_Cedar_30x40x900mm,9,12.0,0.68,0.0,0.00,942.1,942.1,0.00,tierA_Noaki_Ohmiya_2015_AIJE_80_481_WoodCribs.pdf_p3_Table2_p5_Fig8
+BRI_Crib_9L_w31p50,Wood_Crib_900mm,Japanese_Cedar_30x40x900mm,9,12.0,0.68,0.0,31.50,942.1,695.1,9.68,tierA_Noaki_Ohmiya_2015_AIJE_80_481_WoodCribs.pdf_p3_Table2_p5_Fig8
+BRI_Crib_9L_w63p00,Wood_Crib_900mm,Japanese_Cedar_30x40x900mm,9,12.0,0.68,0.0,63.00,942.1,395.1,10.72,tierA_Noaki_Ohmiya_2015_AIJE_80_481_WoodCribs.pdf_p3_Table2_p5_Fig8
+BRI_Crib_12L_w00p00,Wood_Crib_900mm,Japanese_Cedar_30x40x900mm,12,15.9,0.68,0.0,0.00,1271.0,1271.0,0.00,tierA_Noaki_Ohmiya_2015_AIJE_80_481_WoodCribs.pdf_p3_Table2_p5_Fig8
+BRI_Crib_12L_w31p50,Wood_Crib_900mm,Japanese_Cedar_30x40x900mm,12,15.9,0.68,0.0,31.50,1271.0,943.8,12.82,tierA_Noaki_Ohmiya_2015_AIJE_80_481_WoodCribs.pdf_p3_Table2_p5_Fig8
+BRI_Crib_12L_w63p00,Wood_Crib_900mm,Japanese_Cedar_30x40x900mm,12,15.9,0.68,0.0,63.00,1271.0,593.5,13.28,tierA_Noaki_Ohmiya_2015_AIJE_80_481_WoodCribs.pdf_p3_Table2_p5_Fig8
+BRI_Crib_12L_w94p50,Wood_Crib_900mm,Japanese_Cedar_30x40x900mm,12,15.9,0.68,0.0,94.50,1271.0,447.2,10.76,tierA_Noaki_Ohmiya_2015_AIJE_80_481_WoodCribs.pdf_p3_Table2_p5_Fig8
+BRI_Crib_12L_w126p0,Wood_Crib_900mm,Japanese_Cedar_30x40x900mm,12,15.9,0.68,0.0,126.00,1271.0,0.0,12.45,tierA_Noaki_Ohmiya_2015_AIJE_80_481_WoodCribs.pdf_p3_Table2_p5_Fig8

@@ -1,0 +1,5 @@
+Test_ID,Material,Raw_Rows,Duration_s,Burner_Max_kW,Peak_HRR_kW,Time_to_Peak_s,THR_MJ,Peak_Rad_Flux_kW_m2,Peak_Ksmoke_1_m,Raw_CSV_URL
+Test1_PMMA_R1,PMMA,2099,1796.0,60.0,2540.2,743.0,511.86,4.87,0.39,https://www.nist.gov/fcd-s3?path=/HRR/ASSET_FILES/NRC_Parallel_Panel/data/1560520789_Test1_PMMA_R1.csv
+Test11_PVC_R1,PVC,3001,2506.0,60.0,163.2,715.0,150.07,0.63,1.01,https://www.nist.gov/fcd-s3?path=/HRR/ASSET_FILES/NRC_Parallel_Panel/data/1565184263_Test11_PVC_R1.csv
+Test18_XLPE2_R1,XLPE2,1030,668.0,60.0,3992.3,84.0,103.91,6.76,1.357,https://www.nist.gov/fcd-s3?path=/HRR/ASSET_FILES/NRC_Parallel_Panel/data/1606229457_Test18_XLPE2_R1.csv
+Test20_OSB_R1,OSB,1376,1207.0,60.0,621.8,221.0,275.02,1.28,0.073,https://www.nist.gov/fcd-s3?path=/HRR/ASSET_FILES/NRC_Parallel_Panel/data/1607355642_Test20_OSB_R1.csv

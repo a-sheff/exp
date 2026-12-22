@@ -1,0 +1,19 @@
+﻿Exp ID,Exp type,Platforms,Heat flux panels,Heat flux gauges,Sampling media location,DAQ freq,Burner Type
+G-HK-F,Freeburn,under pan,1.83 m (6 ft),in walls,"front: 0.94 m, rear: 2.03 m",2,Diffusion
+E-CB-F,Freeburn,under pan,2.74 m (9 ft),in walls,"front: 3.05 m (10 ft), rear: 4.57 m (15 ft), plume",2,Diffusion
+E-NL-F,Freeburn,under pan,2.74 m (9 ft),in walls,"front: 3.05 m (10 ft), rear: 4.57 m (15 ft), plume",2,Diffusion
+E-HI-F,Freeburn,under pan,2.74 m (9 ft),in walls,"front: 3.05 m (10 ft), rear: 4.57 m (15 ft), plume",2,Diffusion
+E-TM-F,Freeburn,under pan,2.74 m (9 ft),in walls,"front: 3.05 m (10 ft), rear: 4.57 m (15 ft), plume",2,Diffusion
+E-FM-F,Freeburn,under pan,2.74 m (9 ft),in walls,"front: 3.05 m (10 ft), rear: 4.57 m (15 ft), plume",2,Diffusion
+E-HK-F,Freeburn,under pan,2.74 m (9 ft),in walls,"front: 3.05 m (10 ft), rear: 4.57 m (15 ft), plume",2,Diffusion
+G-HK-F2,Freeburn,under pan,2.74 m (9 ft),in walls,"front: 3.05 m (10 ft), rear: 4.57 m (15 ft), plume",1,Diffusion
+G-TR-F,Freeburn,under pan,2.74 m (9 ft),in walls,"front: 3.05 m (10 ft), rear: 4.57 m (15 ft), plume",1,Premixed
+E-HK-S,Suppression,none,none,"1 side, 2.44 m (8 ft)","rear: 4.57 m (15 ft), plume, on firefighters",1,Premixed
+E-CB-S,Suppression,none,none,"1 side, 2.44 m (8 ft)","rear: 4.57 m (15 ft), plume, on firefighters",1,Premixed
+E-TM-S,Suppression,none,none,"1 side, 2.44 m (8 ft)","rear: 4.57 m (15 ft), plume, on firefighters",1,Premixed
+E-FM-S,Suppression,none,none,"1 side, 2.44 m (8 ft)","rear: 4.57 m (15 ft), plume, on firefighters",1,Premixed
+E-FM-B,Blanket,none,none,"1 side, 2.44 m (8 ft)","rear: 4.57 m (15 ft), plume, on firefighters",1,Premixed
+E-TM-B,Blanket,none,none,"1 side, 2.44 m (8 ft)","rear: 4.57 m (15 ft), plume, on firefighters",1,Premixed
+E-FM-SA,Suppression,none,none,"1 side, 2.44 m (8 ft)","rear: 4.57 m (15 ft), plume, on firefighters",1,Premixed
+E-FM-BS,Blanket,none,none,"1 side, 2.44 m (8 ft)","rear: 4.57 m (15 ft), plume, on firefighters",1,Premixed
+E-TM-BS,Blanket,none,none,"1 side, 2.44 m (8 ft)","rear: 4.57 m (15 ft), plume, on firefighters",1,Premixed

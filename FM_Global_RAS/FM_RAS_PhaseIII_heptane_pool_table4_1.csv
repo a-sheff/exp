@@ -1,0 +1,11 @@
+Test_No,Date,T_inside_C,RH_inside_pct,RAS_Type,Position,RAS_Activation_Time_s,Derived_Heat_Flux_kW_m2,Conventional_QR_Activated,Notes
+1,2014-09-09,21,60,RAS_B,North,no_activation,,No,Water trapped inside escutcheon dome cooled link; switched to dry pipe
+2,2014-09-09,21,60,RAS_A,North,124,2.3,No,"1.0 m dia heptane pan, 1.2 cm depth, 2.0 MW est, z=3.0 m, r=2.0 m"
+3,2014-09-09,21,60,RAS_A,North,126,2.3,Yes,RAS A spray pushed flames toward conventional QR sprinkler (Fig 4-5)
+4,2014-09-09,21,60,RAS_A,South,68,3.1,No,Slight lab draft leaned flame toward South
+5,2014-09-09,21,60,RAS_A,North,92,2.7,No,
+6,2014-09-09,21,60,RAS_A,South,64,3.2,No,Slight lab draft leaned flame toward South
+7,2014-09-10,20,68,RAS_B,North,81,3.4,No,Dry pipe installation
+8,2014-09-10,20,68,RAS_B,North,106,3.0,No,Dry pipe installation
+9,2014-09-10,20,68,RAS_B,North,139,2.6,No,Dry pipe installation
+10,2014-09-10,20,68,RAS_B,North,120,2.8,No,Dry pipe installation

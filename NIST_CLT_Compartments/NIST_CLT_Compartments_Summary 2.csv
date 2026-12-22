@@ -1,0 +1,7 @@
+Test_ID,Date,Room_LxWxH_m,Opening_WxH_m,Gypsum_Protection,Exposed_CLT,Fuel_Load_MJ_m2,PHRR_kW,PHRR_Uc_kW,Time_to_PHRR_min,THR_MJ,THR_Uc_MJ,NGTHR_MJ,TFM_kg,TFM_Uc_kg,O2_Yield_kg_kg,Raw_Rows,Avg10s_Rows,Raw_Filename
+CLT_Room_Test_1-1,2017-02-16,9.1x4.6x2.7,1.8x2.0,3_layers_TypeX_all_walls_and_ceiling,None,550,9487,588,15.28,17883,1134,46.94,899,106,1.55,11687,1059,1487257877_CLT_Room_Test_1-1.csv
+CLT_Room_Test_1-2,2017-02-23,9.1x4.6x2.7,3.6x2.0,2_layers_TypeX_all_walls_and_ceiling,None,550,12451,760,15.68,18541,1128,45.11,932,109,1.51,8482,749,1487904718_CLT_Room_Test_1-2.csv
+CLT_Room_Test_1-3,2017-03-16,9.1x4.6x2.7,3.6x2.0,2_layers_walls_3_layers_ceiling,Wall_1,550,14171,855,12.93,32448,2076,40.48,1631,194,1.55,16350,1557,1489674037_CLT_Room_Test_1-3.csv
+CLT_Room_Test_1-4,2017-03-21,9.1x4.6x2.7,1.8x2.0,3_layers_TypeX_all_walls,Ceiling,550,13114,786,12.03,35941,2218,36.49,1806,212,1.54,12116,1165,1490104501_CLT_Room_Test_1-4.csv
+CLT_Room_Test_1-5,2017-04-13,9.1x4.6x2.7,1.8x2.0,3_layers_TypeX_3walls_and_ceiling,Wall_1,550,10372,627,202.65,53580,3338,44.35,2692,317,1.59,15848,1502,1492091485_CLT_Room_Test_1-5.csv
+CLT_Room_Test_1-6,2017-04-18,9.1x4.6x2.7,1.8x2.0,3_layers_TypeX_3walls,Wall_1_and_Ceiling,550,12910,771,10.38,78200,4729,24.97,3930,459,1.56,14250,1345,1492523586_CLT_Room_Test_1-6.csv

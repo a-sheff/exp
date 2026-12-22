@@ -1,0 +1,7 @@
+Source,Sprinkler,Pressure_bar,Plume_Conv_HRR_MW,Region,Measured_ADD_L_min_m2,Notes
+Wang2014_p1179_Ref14,K11.2_upright,1.31,2.0,Inner_columns,5.85,Steady-state ADD apparatus on axis of 2 MW heptane spray plume
+Wang2014_p1179_Ref14,K11.2_upright,1.31,2.0,Intermediate_columns,6.41,Steady-state ADD apparatus on axis of 2 MW heptane spray plume
+Wang2014_p1180_sim,K11.2_upright,1.31,2.0,Outer_columns_sim,2.6,Simulated initial outer-column flux; intermediate rose 4.8->7.6 L/min/m2 at 60-75s
+FM_p15169_Table4-1_p33_CFD,K200_K14_ESFR_pendent,3.4,3.0,0deg_flat_ceiling_4heads,,FireFOAM CFD simulation (NOT experimental): Avg 4-head activation t_avg=49s at 3.0 MW conv HRR; Zhou et al. spray inputs
+FM_p15169_Table4-1_p33_CFD,K200_K14_ESFR_pendent,3.4,2.7,18.4deg_sloped_ceiling_4heads,,FireFOAM CFD simulation (NOT experimental): Avg 4-head activation t_avg=46s at 2.7 MW; 4.4% spray impinges ceiling (parallel-to-floor)
+FM_p15169_Table4-1_p33_CFD,K200_K14_ESFR_pendent,3.4,2.1,33.7deg_sloped_ceiling_4heads,,FireFOAM CFD simulation (NOT experimental): Avg 4-head activation t_avg=38s at 2.1 MW; 13.2% spray impinges ceiling (parallel-to-floor)

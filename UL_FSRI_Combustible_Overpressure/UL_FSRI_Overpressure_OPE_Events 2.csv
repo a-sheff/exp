@@ -1,0 +1,12 @@
+Event,Category,Max_Expansion_Rate_m2_s,Max_Contraction_Rate_m2_s,Approx_Time_s_Fig9,Approx_Peak_Vent_Temp_C_Fig9,Approx_Peak_Vent_Pressure_Pa_Fig9,Source
+OPE1,S,19.8,-18.2,4030,380,20,Table 5 (exact) + Fig 9 (digitized)
+OPE2,S,21.8,-16.6,4190,390,15,Table 5 (exact) + Fig 9 (digitized)
+OPE3,F,120.0,-118.2,4310,520,230,Table 5 (exact) + Fig 9 (digitized)
+OPE4,F,135.0,-173.9,4390,690,255,Table 5 (exact) + Fig 9 (digitized)
+OPE5,"F, S",108.4,-203.6,4445,610,195,Table 5 (exact) + Fig 9 (digitized)
+OPE6,"F, S",194.8,-377.1,4530,740,210,Table 5 (exact) + Fig 9 (digitized)
+OPE7,"F, S",401.7,-440.8,4610,730,420,Table 5 (exact) + Fig 9 (digitized)
+OPE8,"F, S",197.5,-276.6,4700,630,435,Table 5 (exact) + Fig 9 (digitized)
+OPE9,F,190.5,-86.1,4810,650,220,Table 5 (exact) + Fig 9 (digitized)
+OPE10,F,134.1,-93.8,4860,560,205,Table 5 (exact) + Fig 9 (digitized)
+OPE11,F,110.8,-300.4,4980,700,140,Table 5 (exact) + Fig 9 (digitized)

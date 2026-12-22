@@ -1,0 +1,4 @@
+Wind_Speed_m_s,Wind_Unc_pct,Pan_Count,Pan_Rows,Pan_Dim_cm,Number_Dist_Center_xc_m,Number_Dist_Width_w_m,Peak_Lofting_Range_m,Mass_vs_Area_Slope_ZeroIntercept,Mean_Brand_Mass_g,Brand_Mass_SD_g,Mass_Flux_g_m2_s,Area_Unc_pct,Source
+0.0,10,277,40,49.5x29.5,1.40,0.61,1.00-1.80,0.48,0.04,0.02,16.5,10,Zhou_Suzuki_Manzello_2015_NIST915940_and_SP1126
+6.0,10,277,40,49.5x29.5,2.69,1.61,2.20-3.20,0.51,0.04,0.02,16.5,10,Zhou_Suzuki_Manzello_2015_NIST915940_and_SP1126
+9.0,10,277,40,49.5x29.5,4.21,2.52,5.80-6.30,0.48,0.04,0.02,16.5,10,Zhou_Suzuki_Manzello_2015_NIST915940_and_SP1126

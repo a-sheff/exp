@@ -1,0 +1,10 @@
+Test_ID,Fuel,Substrate,Equiv_Dia_m,Fuel_Depth_mm,Surface_Flux_kW_m2,Substrate_Flux_kW_m2,Transmitted_Pct,Notes
+PF73A,Gasoline,Steel,0.34,1,48,37,77.1,Table D.1 p.D-2 (PDF p.229): 1 mm steel substrate gauge
+PF49B,Gasoline,Steel,0.34,1,41,39,95.1,Table D.1 p.D-2 (PDF p.229): 1 mm steel substrate gauge
+PF50A,Gasoline,Steel,0.34,5,65,38,58.5,Table D.1 p.D-2 (PDF p.229): 5 mm steel substrate gauge
+PF74A,Gasoline,Steel,0.34,5,65,34,52.3,Table D.1 p.D-2 (PDF p.229): 5 mm steel substrate gauge
+PF51A,Gasoline,Steel,0.34,10,53,7,13.2,Table D.1 p.D-2 (PDF p.229): 10 mm steel substrate gauge
+PF75A,Gasoline,Steel,0.34,10,50,7,14.0,Table D.1 p.D-2 (PDF p.229): 10 mm steel substrate gauge
+PF52A,Gasoline,Steel,0.34,20,48,2,4.2,Table D.1 p.D-2 (PDF p.229): 20 mm steel substrate gauge
+PF76A,Gasoline,Steel,0.34,20,49,2,4.1,Table D.1 p.D-2 (PDF p.229): 20 mm steel substrate gauge
+Mealy2014_Ref,Thin_Film_Spill,Glass_Impermeable,,0.7,,,72.0,"Mealy, Benfer & Gottuk (Fire Technology 2014) / Report Sec. 5: up to 72% flame radiation penetrates thin spill into substrate"

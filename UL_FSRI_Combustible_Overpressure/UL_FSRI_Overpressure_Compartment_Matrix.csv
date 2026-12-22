@@ -1,0 +1,12 @@
+Case_ID,Config,L_m,W_m,H_m,Wall_Material,Internal_Joists,Opening_Loc,Opening_W_m,Opening_H_m,Opening_Area_m2,Steady_HRR_MW_Fig3b,Peak_HRR_MW_Fig2,OPE_Observed,Crib_Spec
+C1_W0p2_Front,1_Soffit,2.40,1.20,1.20,25mm_Plywood,No,Front,0.20,1.00,0.20,0.33,0.45,Yes,24 sticks 45x45x300mm plywood (6 layers)
+C1_W0p4_Front,1_Soffit,2.40,1.20,1.20,25mm_Plywood,No,Front,0.40,1.00,0.40,1.46,2.00,No,24 sticks 45x45x300mm plywood (6 layers)
+C1_W0p8_Front,1_Soffit,2.40,1.20,1.20,25mm_Plywood,No,Front,0.80,1.00,0.80,2.00,2.30,No,24 sticks 45x45x300mm plywood (6 layers)
+C1_W1p2_Front,1_Soffit,2.40,1.20,1.20,25mm_Plywood,No,Front,1.20,1.00,1.20,2.12,2.20,No,24 sticks 45x45x300mm plywood (6 layers)
+C1_W1p2_Side,1_Soffit,2.40,1.20,1.20,25mm_Plywood,No,Long_Side,1.20,1.00,1.20,2.50,3.45,No,24 sticks 45x45x300mm plywood (6 layers)
+C2_W0p1_Front,2_FullHeight_Joists,2.40,1.20,1.20,25mm_Plywood,Yes_50x200mm,Front,0.10,1.20,0.12,0.27,0.95,Yes,28 sticks 50x50x400mm pine/plywood (7 layers)
+C2_W0p1_Side,2_FullHeight_Joists,2.40,1.20,1.20,25mm_Plywood,Yes_50x200mm,Long_Side,0.10,1.20,0.12,0.32,0.70,No,28 sticks 50x50x400mm plywood (7 layers)
+C2_W0p2_Front,2_FullHeight_Joists,2.40,1.20,1.20,25mm_Plywood,Yes_50x200mm,Front,0.20,1.20,0.24,0.83,1.18,No,28 sticks 50x50x400mm pine/plywood (7 layers)
+C2_W0p4_Front,2_FullHeight_Joists,2.40,1.20,1.20,25mm_Plywood,Yes_50x200mm,Front,0.40,1.20,0.48,1.52,1.72,No,28 sticks 50x50x400mm plywood (7 layers)
+C2_W0p8_Front,2_FullHeight_Joists,2.40,1.20,1.20,25mm_Plywood,Yes_50x200mm,Front,0.80,1.20,0.96,1.77,2.45,No,28 sticks 50x50x400mm plywood (7 layers)
+OPE_Dedicated_Box,3_Dedicated_OPE,2.40,1.20,1.20,25mm_Plywood_Sealed,No,Front,0.25,0.60,0.15,,,Yes_11_Events,Sealed cuboid with 250x600mm vent

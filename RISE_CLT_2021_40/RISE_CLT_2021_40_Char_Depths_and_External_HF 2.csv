@@ -1,0 +1,6 @@
+Test_ID,Beam_Char_PointAvg_mm_Tab7,Beam_Char_AreaAvg_mm_Tab7,Beam_Char_Unc_mm,Ceiling_Char_Median_mm_Fig76,Ceiling_Char_Min_mm_Fig76,Ceiling_Char_Max_mm_Fig76,Ext_HF_4p8m_kW_m2_Tab8,Ext_HF_8p0m_kW_m2_Tab8,Ext_HF_8p0m_Elev_kW_m2_Tab8
+RISE_Test_1,32,32,5,35,30,45,17.1,7.5,
+RISE_Test_2,56,52,5,43,33,57,17.1,9.0,11.0
+RISE_Test_3,56,52,5,46,40,58,14.8,6.6,7.7
+RISE_Test_4,,,5,28,13,45,6.7,4.9,5.7
+RISE_Test_5,59,54,5,50,37,73,,7.6,7.0

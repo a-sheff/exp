@@ -1,0 +1,466 @@
+{
+  "files": [
+    {
+      "id": 59028191,
+      "name": "Readme.pdf",
+      "size": 193809,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/59028191",
+      "supplied_md5": "1815cfcf92d67c2bc21139684d65ad25",
+      "computed_md5": "1815cfcf92d67c2bc21139684d65ad25",
+      "mimetype": "application/pdf"
+    },
+    {
+      "id": 59028188,
+      "name": "Readme.md",
+      "size": 11520,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/59028188",
+      "supplied_md5": "dd2866789de8555056ea9bdb922eab62",
+      "computed_md5": "dd2866789de8555056ea9bdb922eab62",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 59028179,
+      "name": "vehicle_info.csv",
+      "size": 1469,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/59028179",
+      "supplied_md5": "f5abff6c42884f64f92e96f1b48849ef",
+      "computed_md5": "f5abff6c42884f64f92e96f1b48849ef",
+      "mimetype": "text/csv"
+    },
+    {
+      "id": 59028185,
+      "name": "instrumentation.pdf",
+      "size": 91308,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/59028185",
+      "supplied_md5": "83278dac52539d480aabde96bf9ef63f",
+      "computed_md5": "83278dac52539d480aabde96bf9ef63f",
+      "mimetype": "application/pdf"
+    },
+    {
+      "id": 59028182,
+      "name": "instrumentation.csv",
+      "size": 2114,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/59028182",
+      "supplied_md5": "f2de082faeff059f69df3d778c07722f",
+      "computed_md5": "f2de082faeff059f69df3d778c07722f",
+      "mimetype": "text/csv"
+    },
+    {
+      "id": 59025521,
+      "name": "G-HK-F.zip",
+      "size": 11551433362,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/59025521",
+      "supplied_md5": "f0fcdbe7e729a9ed66fa8f04b3873d8b",
+      "computed_md5": "",
+      "mimetype": "undefined"
+    },
+    {
+      "id": 59025524,
+      "name": "E-CB-F.zip",
+      "size": 13251222833,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/59025524",
+      "supplied_md5": "27d99104e714ca92567131ec3da4d0a8",
+      "computed_md5": "27d99104e714ca92567131ec3da4d0a8",
+      "mimetype": "undefined"
+    },
+    {
+      "id": 59026169,
+      "name": "E-NL-F.zip",
+      "size": 9281384007,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/59026169",
+      "supplied_md5": "f08ec66d01a5673a2723de9de9494881",
+      "computed_md5": "f08ec66d01a5673a2723de9de9494881",
+      "mimetype": "undefined"
+    },
+    {
+      "id": 59026166,
+      "name": "E-HI-F.zip",
+      "size": 8728701124,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/59026166",
+      "supplied_md5": "d7e65a0a7e7656771dbcd7f3708ae72f",
+      "computed_md5": "d7e65a0a7e7656771dbcd7f3708ae72f",
+      "mimetype": "undefined"
+    },
+    {
+      "id": 59026160,
+      "name": "E-TM-F.zip",
+      "size": 7134990863,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/59026160",
+      "supplied_md5": "75dbd4f5a1c41675250db848fb076f6d",
+      "computed_md5": "75dbd4f5a1c41675250db848fb076f6d",
+      "mimetype": "undefined"
+    },
+    {
+      "id": 59026163,
+      "name": "E-FM-F.zip",
+      "size": 8235628420,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/59026163",
+      "supplied_md5": "34c0f6c17124c2f9ad760cd1cd6ba213",
+      "computed_md5": "34c0f6c17124c2f9ad760cd1cd6ba213",
+      "mimetype": "undefined"
+    },
+    {
+      "id": 59025398,
+      "name": "E-HK-F.zip",
+      "size": 10448873064,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/59025398",
+      "supplied_md5": "bb83abd9a2ac150c593c9f2400848b52",
+      "computed_md5": "",
+      "mimetype": "undefined"
+    },
+    {
+      "id": 59025209,
+      "name": "G-HK-F2.zip",
+      "size": 16708355420,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/59025209",
+      "supplied_md5": "566985b18038236c56f99196471df3ee",
+      "computed_md5": "566985b18038236c56f99196471df3ee",
+      "mimetype": "undefined"
+    },
+    {
+      "id": 59025551,
+      "name": "G-TR-F.zip",
+      "size": 16028811786,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/59025551",
+      "supplied_md5": "7a238f6c8e22fa80f64ae72b17dce3ff",
+      "computed_md5": "",
+      "mimetype": "undefined"
+    },
+    {
+      "id": 59025989,
+      "name": "E-HK-S.zip",
+      "size": 144963378,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/59025989",
+      "supplied_md5": "33875908995e7d785f3690d0b925ed4b",
+      "computed_md5": "33875908995e7d785f3690d0b925ed4b",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 59025911,
+      "name": "E-CB-S.zip",
+      "size": 33181630,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/59025911",
+      "supplied_md5": "c02d0e0fc75fee1ad2bc28926fff267c",
+      "computed_md5": "c02d0e0fc75fee1ad2bc28926fff267c",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 59025917,
+      "name": "E-TM-S.zip",
+      "size": 100817265,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/59025917",
+      "supplied_md5": "e3242eb153f470c4fd37cbd0327ce3e7",
+      "computed_md5": "e3242eb153f470c4fd37cbd0327ce3e7",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 59025914,
+      "name": "E-FM-S.zip",
+      "size": 42884435,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/59025914",
+      "supplied_md5": "d267a40dd36c77b315dc887c09c89824",
+      "computed_md5": "d267a40dd36c77b315dc887c09c89824",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 59026148,
+      "name": "E-FM-B.zip",
+      "size": 1170647125,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/59026148",
+      "supplied_md5": "a4fe5cad2a1b980b008e4c34f7830b30",
+      "computed_md5": "a4fe5cad2a1b980b008e4c34f7830b30",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 59026034,
+      "name": "E-TM-B.zip",
+      "size": 284430423,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/59026034",
+      "supplied_md5": "e99960c1df8ca5561b234a90c9c5b845",
+      "computed_md5": "e99960c1df8ca5561b234a90c9c5b845",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 59026031,
+      "name": "E-FM-SA.zip",
+      "size": 222654460,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/59026031",
+      "supplied_md5": "7fb5f31b5e86810f54d4f308f4179f75",
+      "computed_md5": "7fb5f31b5e86810f54d4f308f4179f75",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 59026145,
+      "name": "E-FM-BS.zip",
+      "size": 885162980,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/59026145",
+      "supplied_md5": "50d60682e6a2cd0cc8458a7b7588e81a",
+      "computed_md5": "50d60682e6a2cd0cc8458a7b7588e81a",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 59026052,
+      "name": "E-TM-BS.zip",
+      "size": 447347557,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/59026052",
+      "supplied_md5": "8192787acbf410f0ac601785e4cb87c5",
+      "computed_md5": "8192787acbf410f0ac601785e4cb87c5",
+      "mimetype": "application/zip"
+    }
+  ],
+  "folder_structure": {},
+  "authors": [
+    {
+      "id": 22463233,
+      "full_name": "Nathaniel G. Sauer",
+      "first_name": "Nathaniel G.",
+      "last_name": "Sauer",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": "0000-0002-1505-324X"
+    },
+    {
+      "id": 22463131,
+      "full_name": "Matthew J. DiDomizio",
+      "first_name": "Matthew J.",
+      "last_name": "DiDomizio",
+      "is_active": true,
+      "url_name": "Matthew_J_DiDomizio",
+      "orcid_id": "0000-0002-0472-4722"
+    },
+    {
+      "id": 22479211,
+      "full_name": "Richard M. Kesler",
+      "first_name": "Richard M.",
+      "last_name": "Kesler",
+      "is_active": true,
+      "url_name": "Richard_M_Kesler",
+      "orcid_id": ""
+    },
+    {
+      "id": 22463234,
+      "full_name": "Shruti Ghanekar",
+      "first_name": "Shruti",
+      "last_name": "Ghanekar",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": "0000-0003-1191-576X"
+    },
+    {
+      "id": 22463220,
+      "full_name": "Parham Dehghani",
+      "first_name": "Parham",
+      "last_name": "Dehghani",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": "0000-0001-5100-4712"
+    },
+    {
+      "id": 22330871,
+      "full_name": "Gavin P. Horn",
+      "first_name": "Gavin P.",
+      "last_name": "Horn",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": "0000-0002-4364-9673"
+    },
+    {
+      "id": 20461591,
+      "full_name": "Adam Barowy",
+      "first_name": "Adam",
+      "last_name": "Barowy",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": "0000-0001-5448-4037"
+    }
+  ],
+  "custom_fields": [
+    {
+      "name": "List additional ULRI Institutes or Offices that collaborated on this work",
+      "value": [],
+      "settings": {
+        "options": [
+          "Chemical Insights Research Institute",
+          "Digital Safety Research Institute",
+          "Electrochemical Safety Research Institute",
+          "Fire Safety Research Institute",
+          "Library and Researcher Information Services",
+          "Materials Discovery Research Institute",
+          "Office of Chief Research Officer",
+          "Office of Partnerships",
+          "Office of Research Experiences & Education"
+        ],
+        "placeholder": "List additional ULRI Institutes or Offices",
+        "is_multiple": true
+      },
+      "field_type": "dropdown",
+      "order": null,
+      "is_mandatory": false
+    }
+  ],
+  "figshare_url": "https://ulri.figshare.com/articles/dataset/Measurement_data_from_full-scale_fire_experiments_of_battery_electric_vehicles_and_internal_combustion_engine_vehicles/30438392",
+  "download_disabled": false,
+  "description": "<p>Refer to Readme.pdf or Readme.md for information on this dataset.</p><h2>Test Summary</h2><p><em>Table 1: Test Summary</em></p><p dir=\"ltr\"></p><table><tr>  <td>Code</td><td>Vehicle type</td><td>Year</td><td>Make</td><td>Model</td><td>Type</td></tr><tr><td>G-HK-F</td><td>ICEV</td><td>2020</td><td>Hyundai</td><td>Kona SEL</td><td>Free burn</td></tr><tr><td>E-CB-F</td><td>EV</td><td>2021</td><td>Chevy</td><td>Bolt EV LT</td><td>Free burn</td></tr><tr><td>E-NL-F</td><td>EV</td><td>2019</td><td>Nissan</td><td>Leaf S</td><td>Free burn</td></tr><tr><td>E-HI-F</td><td>EV</td><td>2019</td><td>Hyundai</td><td>Ioniq Limited</td><td>Free burn</td></tr><tr><td>E-TM-F</td><td>EV</td><td>2022</td><td>Tesla</td><td>Model 3 Long Range</td><td>Free burn</td></tr><tr><td>E-FM-F</td><td>EV</td><td>2022</td><td>Ford</td><td>Mustang Mach E GT</td><td>Free burn</td></tr><tr><td>E-HK-F</td><td>EV</td><td>2020</td><td>Hyundai</td><td>Kona SEL</td><td>Free burn</td></tr><tr><td>G-HK-F2</td><td>ICEV</td><td>2020</td><td>Hyundai</td><td>Kona SEL</td><td>Free burn</td></tr><tr><td>G-TR-F</td><td>ICEV</td><td>2019</td><td>Toyota</td><td>RAV4 XLE AWD</td><td>Free burn</td></tr><tr><td>E-HK-S</td><td>EV</td><td>2019</td><td>Hyundai</td><td>Kona SEL</td><td>Suppression</td></tr><tr><td>E-CB-S</td><td>EV</td><td>2021</td><td>Chevy</td><td>Bolt EV LT</td><td>Suppression</td></tr><tr><td>E-TM-S</td><td>EV</td><td>2021</td><td>Tesla</td><td>Model 3 Long Range</td><td>Suppression</td></tr><tr><td>E-FM-S</td><td>EV</td><td>2022</td><td>Ford</td><td>Mustang Mach E GT</td><td>Suppression</td></tr><tr><td>E-FM-B</td><td>EV</td><td>2022</td><td>Ford</td><td>Mustang Mach E GT</td><td>Blanket</td></tr><tr><td>E-TM-B</td><td>EV</td><td>2022</td><td>Tesla</td><td>Model 3 Long Range</td><td>Blanket</td></tr><tr><td>E-FM-SA</td><td>EV</td><td>2022</td><td>Ford</td><td>Mustang Mach E GT</td><td>Suppression(a)</td></tr><tr><td>E-FM-BS</td><td>EV</td><td>2021</td><td>Ford</td><td>Mustang Mach E GT</td><td>Blanket(b)</td></tr><tr><td>E-TM-BS</td><td>EV</td><td>2022</td><td>Tesla</td><td>Model 3 Long Range</td><td>Blanket(b)</td></tr></table><p>(a) Suppression experiment with encapsulator agent<br>(b) Blanket experiments with water suppression</p><h2>Repository Structure</h2><p>The repository contains several subdirectories and file types. There are five files in the root directory which contain information pertinent to the entire dataset.</p><h4>Root Files</h4><p dir=\"ltr\"></p><ul><p></p><li><strong>readme.md</strong>: Contains information about the data repository and experiments.</li><li><strong>readme.pdf</strong>: Identical pdf copy of the <code>readme.md</code> file.</li><li><strong>instrumentation.pdf</strong>: Plan view of the laboratory space and instrumentation used in most experiments.</li><li><strong>instrumentation.csv</strong>: Details of the instrumentation used in each experiment.</li><li><strong>vehicle_info.md</strong>: Details of the vehicles used in each experiment.</li></ul><h4>Experiment Directories</h4><p>There are 18 zip files (one per experiment) that contain the datasets for each experiment. The name of each zip file (subfolder) corresponds to the experiment ID in Table 1.</p><blockquote><strong>Note:</strong> Some datasets are only present for a subset of experiments, depending on the objectives and instrumentation used in the experiment. For example, the mass-loss load cells were not used during suppression experiments; therefore, mass data is not present for these experiments. Details of the instruments used in each experiment are included in <code>instrumentation.csv</code>.</blockquote><p dir=\"ltr\"></p><ul><p></p><li><strong>information.md</strong>: A plain-text file containing general information about the experiment, including details of the vehicle and initiating fire.</li><li><strong>events.csv</strong>: CSV file where:<br>\u00a0\u00a0\u2022 Col\u00a01: description of the event<br>\u00a0\u00a0\u2022 Col\u00a02: time of the event (format <code>hh:mm:ss</code>)<br>All time-series data are shifted relative to ignition, where ignition is set at <em>t\u00a0=\u00a00\u00a0s</em>.</li><li><strong>data_timeseries.csv</strong>: Contains time-series measurements:<br>\u00a0\u00a0\u2022 Col\u00a01: time stamp (shifted relative to ignition)<br>\u00a0\u00a0\u2022 Remaining columns: sensor readings including heat-flux gauges, thermocouples, flow meters, water-additive load cell, and mass-flow controller.</li><li><strong>data_massloss.csv</strong>: Contains vehicle mass data:<br>\u00a0\u00a0\u2022 Col\u00a01: time step<br>\u00a0\u00a0\u2022 Col\u00a02: total mass<br>\u00a0\u00a0\u2022 Col\u00a03: calculated mass-loss rate<br>\u00a0\u00a0\u2022 Col\u00a04: calculated heat-release rate.</li><li><strong>data_heatflux.zip</strong>: ZIP archive containing 12 HDF5 files (readable via Python <code>h5py</code>). Six files (<code>T_XX</code>) record temperature and six (<code>HF_XX</code>) record incident radiative heat flux to plate sensors located along the driver and passenger sides of the vehicle. Here \u201cXX\u201d indicates panel position: <code>DF</code>, <code>DM</code>, <code>DR</code>, <code>PF</code>, <code>PM</code>, <code>PR</code> (driver/passenger & front/middle/rear).</li><li><strong>data_ftir.zip</strong>: ZIP archive containing FTIR gas-spectra data:<br>\u00a0\u00a0a) <code>Info-file.txt</code>: FTIR parameters<br>\u00a0\u00a0b) log file: gas cell pressure (hPa) and temperature (K) vs time after ignition<br>\u00a0\u00a0c) <code>Spectra/</code>: CSVs with columns:<br>\u00a0\u00a0\u00a0\u00a0\u2022 1\u00a0=\u00a0wavenumber (cm\u207b\u00b9)<br>\u00a0\u00a0\u00a0\u00a0\u2022 2\u00a0=\u00a0transmitted intensity<br>File names follow <code>data_point_after_burner_ignition_(timestamp)</code>, where timestamp is <code>yyyy_mm_dd_hr_mm_ss_sss</code> (milliseconds = <code>sss</code>).</li><li><strong>Cabin Fluoride Filter Results.pdf</strong>: Report containing analytical results for particulate fluoride and hydrofluoric acid collected from the vehicle cabin fluoride filter.</li><li><strong>data_airsampling.csv</strong>: Summarizes compound masses from air samples:<br>\u00a0\u00a0\u2022 Col\u00a01: test name<br>\u00a0\u00a0\u2022 Col\u00a02: sampling location<br>\u00a0\u00a0\u2022 Cols\u00a03\u201347: measured compound and unit<br>Mass values below detection limit are listed as <code></code>; samples not collected are labeled <code>NA</code>.</li><li><strong>data_airsamplingtime.csv</strong>: Contains sampling-pump run times:<br>\u00a0\u00a0\u2022 Col\u00a01: test name<br>\u00a0\u00a0\u2022 Col\u00a02: sampling location<br>Each subsequent column lists pump duration (min). Missing samples are labeled <code>NA</code>.</li></ul><p dir=\"ltr\"><br></p>",
+  "funding": null,
+  "funding_list": [],
+  "version": 1,
+  "status": "public",
+  "size": 104701790352,
+  "created_date": "2025-10-24T17:43:04Z",
+  "modified_date": "2026-07-01T20:01:24Z",
+  "is_public": true,
+  "is_confidential": false,
+  "is_metadata_record": false,
+  "confidential_reason": "",
+  "metadata_reason": "",
+  "license": {
+    "value": 10,
+    "name": "CC BY-NC 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "tags": [
+    "electric vehicle",
+    "automobile",
+    "lithium-ion battery",
+    "combustion",
+    "temperature",
+    "heat transfer",
+    "gas composition",
+    "chemical exposure",
+    "ULRI",
+    "FSRI",
+    "safety research",
+    "safety science"
+  ],
+  "keywords": [
+    "electric vehicle",
+    "automobile",
+    "lithium-ion battery",
+    "combustion",
+    "temperature",
+    "heat transfer",
+    "gas composition",
+    "chemical exposure",
+    "ULRI",
+    "FSRI",
+    "safety research",
+    "safety science"
+  ],
+  "categories": [
+    {
+      "id": 32963,
+      "title": "Engineering",
+      "parent_id": 0,
+      "path": "/32963",
+      "source_id": "40",
+      "taxonomy_id": 102
+    },
+    {
+      "id": 33113,
+      "title": "Fire safety engineering",
+      "parent_id": 33092,
+      "path": "/32963/33092/33113",
+      "source_id": "400507",
+      "taxonomy_id": 102
+    },
+    {
+      "id": 31736,
+      "title": "Fire safety design",
+      "parent_id": 31712,
+      "path": "/31646/31712/31736",
+      "source_id": "330308",
+      "taxonomy_id": 102
+    },
+    {
+      "id": 33344,
+      "title": "Experimental methods in fluid flow, heat and mass transfer",
+      "parent_id": 33329,
+      "path": "/32963/33329/33344",
+      "source_id": "401205",
+      "taxonomy_id": 102
+    },
+    {
+      "id": 33008,
+      "title": "Hybrid and electric vehicles and powertrains",
+      "parent_id": 32993,
+      "path": "/32963/32993/33008",
+      "source_id": "400205",
+      "taxonomy_id": 102
+    }
+  ],
+  "references": [
+    "https://fsri.org/research/fire-safety-batteries-and-electric-vehicles",
+    "https://doi.org/10.1016/j.dib.2026.112471"
+  ],
+  "has_linked_file": false,
+  "citation": "Sauer, Nathaniel G.; DiDomizio, Matthew J.; Kesler, Richard M.; Ghanekar, Shruti; Dehghani, Parham; Horn, Gavin P.; et al. (2025). Measurement data from full-scale fire experiments of battery electric vehicles and internal combustion engine vehicles. UL Research Institutes. Dataset. https://doi.org/10.60752/102376.30438392.v1",
+  "related_materials": [
+    {
+      "id": 234023102,
+      "identifier": "https://fsri.org/research/fire-safety-batteries-and-electric-vehicles",
+      "title": "",
+      "relation": "IsCompiledBy",
+      "identifier_type": "URL",
+      "is_linkout": true,
+      "link": "https://fsri.org/research/fire-safety-batteries-and-electric-vehicles"
+    },
+    {
+      "id": 281436299,
+      "identifier": "10.1016/j.dib.2026.112471",
+      "title": "",
+      "relation": "IsPartOf",
+      "identifier_type": "DOI",
+      "is_linkout": true,
+      "link": "https://doi.org/10.1016/j.dib.2026.112471"
+    }
+  ],
+  "is_embargoed": false,
+  "embargo_date": null,
+  "embargo_type": null,
+  "embargo_title": "",
+  "embargo_reason": "",
+  "embargo_options": [],
+  "id": 30438392,
+  "title": "Measurement data from full-scale fire experiments of battery electric vehicles and internal combustion engine vehicles",
+  "doi": "10.60752/102376.30438392.v1",
+  "handle": "",
+  "url": "https://api.figshare.com/v2/articles/30438392",
+  "published_date": "2025-10-24T17:43:04Z",
+  "thumb": "https://s3-us-east-2.amazonaws.com/figshare-production-eu-ulri-previews2235-us-east-2/59028185/thumb.png",
+  "defined_type": 3,
+  "defined_type_name": "dataset",
+  "group_id": 56261,
+  "url_private_api": "https://api.figshare.com/v2/account/articles/30438392",
+  "url_public_api": "https://api.figshare.com/v2/articles/30438392",
+  "url_private_html": "https://figshare.com/account/articles/30438392",
+  "url_public_html": "https://ulri.figshare.com/articles/dataset/Measurement_data_from_full-scale_fire_experiments_of_battery_electric_vehicles_and_internal_combustion_engine_vehicles/30438392",
+  "timeline": {
+    "posted": "2025-10-24T17:43:04",
+    "firstOnline": "2025-10-24"
+  },
+  "resource_title": null,
+  "resource_doi": null
+}

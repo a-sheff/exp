@@ -1,0 +1,13 @@
+Material,Material_Class,External_Flux_kW_m2,Exp_Crit_Water_Flux_g_m2_s,Uncertainty_g_m2_s,Source
+PMMA,THERMOPLASTIC,0.0,1.3,0.4,tierA_Rasbash_1986_FSS1_1145_WaterExtinctionReview.pdf_p6_Table2_horiz
+PMMA,THERMOPLASTIC,0.0,1.7,0.5,tierA_Rasbash_1986_FSS1_1145_WaterExtinctionReview.pdf_p6_Table2_vert
+POM_Delrin,THERMOPLASTIC,0.0,1.9,0.3,tierA_Rasbash_1986_FSS1_1145_WaterExtinctionReview.pdf_p6_Table2_vert
+POM_Delrin,THERMOPLASTIC,0.0,2.0,0.4,tierA_Rasbash_1986_FSS1_1145_WaterExtinctionReview.pdf_p6_Table2_horiz
+Polystyrene,THERMOPLASTIC,0.0,3.0,0.6,tierA_Rasbash_1986_FSS1_1145_WaterExtinctionReview.pdf_p6_Table2_horiz
+Polyethylene,THERMOPLASTIC,0.0,4.3,0.9,tierA_Rasbash_1986_FSS1_1145_WaterExtinctionReview.pdf_p6_Table2_horiz
+Douglas_Fir_Wood,CELLULOSIC,0.0,1.6,0.3,tierA_Rasbash_1986_FSS1_1145_WaterExtinctionReview.pdf_p6_Bryan_WoodCrib
+Douglas_Fir_Wood,CELLULOSIC,0.0,2.1,0.3,tierA_Lee_1986_FSS1_1177_CorrugatedCartonWaterExtinction.pdf_p9_WoodCrib
+Corrugated_Cardboard,CELLULOSIC,0.0,3.0,0.4,tierA_Lee_1986_FSS1_1177_CorrugatedCartonWaterExtinction.pdf_p9_Carton
+Corrugated_Cardboard,CELLULOSIC,20.1,6.0,1.5,tierA_Yu_Lee_Kung_1994_FSS4_901_RackStorageWaterSuppression.pdf_p7_Eq13_p8_Fig2
+Jarrah_Wood,CELLULOSIC,40.0,6.6,2.2,tierA_Noaki_Ohmiya_2012_AIJE_77_425_WaterFilmCone.pdf_p2_Table3_p4_Table5
+Polystyrene,THERMOPLASTIC,47.8,18.5,1.5,tierA_Yu_Lee_Kung_1994_FSS4_901_RackStorageWaterSuppression.pdf_p7_Eq14_p8_Fig2

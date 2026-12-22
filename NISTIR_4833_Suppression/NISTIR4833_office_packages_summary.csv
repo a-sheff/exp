@@ -1,0 +1,10 @@
+Package_ID,Total_Mass_kg,Ignition_Source,Spray_Density_Avg_mm_s,FreeBurn_Peak_HRR_kW,FreeBurn_Peak_Time_s,Sprk_Act_Time_s,HRR_at_Activation_kW,Suppressed_Behavior,Shielding_Level
+Sofa,N/R,50 kW burner 200 s,0.07,600,835,~420 (1st peak 450 kW),280,Upper flames out in seconds; underside <50 kW,Low
+Office_I_Desk_Table_Chair,290.9,50 kW burner 200 s under ref table,0.07,1300,~1800,N/R,1100 (Test 1) / 950 (Test 2),Top suppressed in seconds; shielded under-table/desk flamelets ~30 min,High (4 paper boxes under table)
+Work_Station_I,290.9,50 kW burner 200 s under work surf,0.07,1700,300,240,1300,Top paper out quickly; terminal & plastic chair + under-desk shielded continued,Moderate-High
+Work_Station_II,290.9,50 kW burner 200 s,0.07,6700,540,360,700,Shelf collapsed at 225s; majority suppressed within 30s; shielded under-desk ~10 min,Moderate
+Trash_Cart_PE_45.5kg,45.5,Electric match mid-height,0.07,<50 (below hood limit),N/A,N/A,N/A,Slow melt/burn >30 min; not tested with sprinkler,N/A
+Paper_Recycling_Cart,11.4,Electric match mid-height,0.07,N/A,N/A,270,700,Majority of visible flames extinguished within 60 s,Low
+Executive_Desk,165.9,50 kW burner 200 s,0.07,N/A,N/A,900,545,Rapid HRR decay (very little shielded fuel),Low
+Office_II_Two_Terminals,297.6,50 kW burner 200 s,0.07,N/A,N/A,840,425,Shielded fuel delayed noticeable HRR drop by ~120 s,High (4 paper boxes under table)
+Secretarial_Desk,258.6,50 kW burner 200 s,0.07,N/A,N/A,240,550,Top out in 120s; heavily shielded under-desk/chair exceeded exp(-0.0023*t) for ~180s before decay,Very High (exceeded bound)

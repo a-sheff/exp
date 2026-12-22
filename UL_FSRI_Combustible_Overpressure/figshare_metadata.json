@@ -1,0 +1,295 @@
+{
+  "files": [
+    {
+      "id": 63561384,
+      "name": "FireBehaviour and Over-Pressure Events in Combustible Compartments.pdf",
+      "size": 3868664,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/63561384",
+      "supplied_md5": "4a0beba5a5ba513384f081ddc2c79454",
+      "computed_md5": "4a0beba5a5ba513384f081ddc2c79454",
+      "mimetype": "application/pdf"
+    }
+  ],
+  "folder_structure": {},
+  "authors": [
+    {
+      "id": 14692970,
+      "full_name": "Aatif Ali Khan",
+      "first_name": "Aatif Ali",
+      "last_name": "Khan",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 1335462,
+      "full_name": "Charles Fleischmann",
+      "first_name": "Charles",
+      "last_name": "Fleischmann",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 23697031,
+      "full_name": "Brad Leslie",
+      "first_name": "Brad",
+      "last_name": "Leslie",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 10071862,
+      "full_name": "Harry Jones",
+      "first_name": "Harry",
+      "last_name": "Jones",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 567007,
+      "full_name": "Nikunj Patel",
+      "first_name": "Nikunj",
+      "last_name": "Patel",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 23697034,
+      "full_name": "Kayla Nuzum",
+      "first_name": "Kayla",
+      "last_name": "Nuzum",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 23697036,
+      "full_name": "Samuel Curran",
+      "first_name": "Samuel",
+      "last_name": "Curran",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 23697038,
+      "full_name": "Zacharee Coventry",
+      "first_name": "Zacharee",
+      "last_name": "Coventry",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    }
+  ],
+  "custom_fields": [
+    {
+      "name": "List additional ULRI Institutes or Offices that collaborated on this work",
+      "value": [],
+      "settings": {
+        "options": [
+          "Chemical Insights Research Institute",
+          "Digital Safety Research Institute",
+          "Electrochemical Safety Research Institute",
+          "Fire Safety Research Institute",
+          "Library and Researcher Information Services",
+          "Materials Discovery Research Institute",
+          "Office of Chief Research Officer",
+          "Office of Partnerships",
+          "Office of Research Experiences & Education"
+        ],
+        "placeholder": "List additional ULRI Institutes or Offices",
+        "is_multiple": true
+      },
+      "field_type": "dropdown",
+      "order": null,
+      "is_mandatory": false
+    }
+  ],
+  "figshare_url": "https://ulri.figshare.com/articles/conference_contribution/Fire_Behaviour_and_Over-Pressure_Events_in_Combustible_Compartments/31963638",
+  "download_disabled": false,
+  "description": "<p dir=\"ltr\">With the shift towards sustainability, mass timber buildings are increasingly being constructed, marking a departure from conventional concrete and steel frame construction. However, fire dynamics and structural behaviour in these combustible compartments are not well understood due to the limited number of experimental studies. This paper aims to expand the currently limited experimental knowledge in this area. The study involves eleven cuboid test compartments, each measuring 1.2 m \u00d7 1.2 m \u00d7 2.4 m. Two distinct experimental configurations, varying in opening sizes and joist arrangements, were used. Compartments with varying opening widths were used in the experiments, with opening widths ranging from 0.1 m to 1.2 m. The temperature was recorded at 18 different locations on the side wall over the duration of the fire, allowing a comparison of the temperature differences throughout the compartment. While much of the recorded thermal data was consistent with established compartment fire behaviour, some counterintuitive vertical temperature profiles were observed, for example, in certain cases, higher temperatures were recorded near the lower portion of the compartment compared to the upper smoke layer. This is likely attributable to the combustible nature of the structure. The heat release rates for all cases were also compared, and it was observed that changing the location of openings, even with the same size and fuel load, can result in significantly different fire sizes. For compartments with small openings, overpressure events, such as smoke explosions, were also observed and are documented in this paper.</p><p dir=\"ltr\">This conference paper was presented at <a href=\"https://www.interflam.co.uk/\" rel=\"noreferrer\" target=\"_blank\">INTERFLAM 2025</a></p>",
+  "funding": null,
+  "funding_list": [],
+  "version": 1,
+  "status": "public",
+  "size": 3868664,
+  "created_date": "2026-04-10T14:36:34Z",
+  "modified_date": "2026-04-10T14:36:35Z",
+  "is_public": true,
+  "is_confidential": false,
+  "is_metadata_record": false,
+  "confidential_reason": "",
+  "metadata_reason": "",
+  "license": {
+    "value": 8,
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "tags": [
+    "fire dynamics research",
+    "Timber buildings",
+    "combustible compartments",
+    "fire behavior properties",
+    "Over-pressure",
+    "ULRI",
+    "FSRI",
+    "Fire safety",
+    "Safety science",
+    "Safety research",
+    "Fire Progression and Spread",
+    "Built environment"
+  ],
+  "keywords": [
+    "fire dynamics research",
+    "Timber buildings",
+    "combustible compartments",
+    "fire behavior properties",
+    "Over-pressure",
+    "ULRI",
+    "FSRI",
+    "Fire safety",
+    "Safety science",
+    "Safety research",
+    "Fire Progression and Spread",
+    "Built environment"
+  ],
+  "categories": [
+    {
+      "id": 31691,
+      "title": "Building construction management and project planning",
+      "parent_id": 31685,
+      "path": "/31646/31685/31691",
+      "source_id": "330202",
+      "taxonomy_id": 102
+    },
+    {
+      "id": 31679,
+      "title": "Sustainable architecture",
+      "parent_id": 31649,
+      "path": "/31646/31649/31679",
+      "source_id": "330110",
+      "taxonomy_id": 102
+    },
+    {
+      "id": 31736,
+      "title": "Fire safety design",
+      "parent_id": 31712,
+      "path": "/31646/31712/31736",
+      "source_id": "330308",
+      "taxonomy_id": 102
+    },
+    {
+      "id": 33344,
+      "title": "Experimental methods in fluid flow, heat and mass transfer",
+      "parent_id": 33329,
+      "path": "/32963/33329/33344",
+      "source_id": "401205",
+      "taxonomy_id": 102
+    },
+    {
+      "id": 31697,
+      "title": "Building information modelling and management",
+      "parent_id": 31685,
+      "path": "/31646/31685/31697",
+      "source_id": "330204",
+      "taxonomy_id": 102
+    },
+    {
+      "id": 31703,
+      "title": "Building science, technologies and systems",
+      "parent_id": 31685,
+      "path": "/31646/31685/31703",
+      "source_id": "330206",
+      "taxonomy_id": 102
+    },
+    {
+      "id": 33059,
+      "title": "Chemical and thermal processes in energy and combustion",
+      "parent_id": 33053,
+      "path": "/32963/33053/33059",
+      "source_id": "400402",
+      "taxonomy_id": 102
+    },
+    {
+      "id": 33107,
+      "title": "Construction materials",
+      "parent_id": 33092,
+      "path": "/32963/33092/33107",
+      "source_id": "400505",
+      "taxonomy_id": 102
+    },
+    {
+      "id": 33113,
+      "title": "Fire safety engineering",
+      "parent_id": 33092,
+      "path": "/32963/33092/33113",
+      "source_id": "400507",
+      "taxonomy_id": 102
+    },
+    {
+      "id": 31913,
+      "title": "Structure and dynamics of materials",
+      "parent_id": 31892,
+      "path": "/31817/31892/31913",
+      "source_id": "340307",
+      "taxonomy_id": 102
+    }
+  ],
+  "references": [
+    "https://fsri.org/resources",
+    "https://www.interflam.co.uk/"
+  ],
+  "has_linked_file": false,
+  "citation": "Khan, Aatif Ali; Fleischmann, Charles; Leslie, Brad; Jones, Harry; Patel, Nikunj; Nuzum, Kayla; et al. (2026). Fire Behaviour and Over-Pressure Events in Combustible Compartments. UL Research Institutes. Conference contribution. https://doi.org/10.60752/102376.31963638.v1",
+  "related_materials": [
+    {
+      "id": 275084295,
+      "identifier": "https://fsri.org/resources",
+      "title": "",
+      "relation": "IsCompiledBy",
+      "identifier_type": "URL",
+      "is_linkout": true,
+      "link": "https://fsri.org/resources"
+    },
+    {
+      "id": 275288307,
+      "identifier": "https://www.interflam.co.uk/",
+      "title": "",
+      "relation": "IsPartOf",
+      "identifier_type": "URL",
+      "is_linkout": true,
+      "link": "https://www.interflam.co.uk/"
+    }
+  ],
+  "is_embargoed": false,
+  "embargo_date": null,
+  "embargo_type": null,
+  "embargo_title": "",
+  "embargo_reason": "",
+  "embargo_options": [],
+  "id": 31963638,
+  "title": "Fire Behaviour and Over-Pressure Events in Combustible Compartments",
+  "doi": "10.60752/102376.31963638.v1",
+  "handle": "",
+  "url": "https://api.figshare.com/v2/articles/31963638",
+  "published_date": "2026-04-10T14:36:34Z",
+  "thumb": "https://ndownloader.figshare.com/article/31963638/thumb/31963638/thumb.png",
+  "defined_type": 14,
+  "defined_type_name": "conference contribution",
+  "group_id": 56261,
+  "url_private_api": "https://api.figshare.com/v2/account/articles/31963638",
+  "url_public_api": "https://api.figshare.com/v2/articles/31963638",
+  "url_private_html": "https://figshare.com/account/articles/31963638",
+  "url_public_html": "https://ulri.figshare.com/articles/conference_contribution/Fire_Behaviour_and_Over-Pressure_Events_in_Combustible_Compartments/31963638",
+  "timeline": {
+    "posted": "2026-04-10T14:36:34",
+    "firstOnline": "2026-04-10"
+  },
+  "resource_title": null,
+  "resource_doi": null
+}

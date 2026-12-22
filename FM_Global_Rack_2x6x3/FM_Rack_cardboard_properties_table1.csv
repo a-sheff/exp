@@ -1,0 +1,17 @@
+Category,Property,Value,Unit,Notes
+Virgin,Thermal_Conductivity,0.42,W/(m*K),Note: Table 1 prints W/m2/K typo; standard k in W/(m*K)
+Virgin,Density,183.7,kg/m3,Direct measurement at room temperature
+Virgin,Heat_Capacity,2697,J/(kg*K),Optimized from FPA 25/50/100 kW/m2
+Virgin,Emissivity,Varies,-,Effective spectral emissivity Ref [18]
+Char,Thermal_Conductivity,0.33,W/(m*K),
+Char,Density,23.6,kg/m3,
+Char,Heat_Capacity,1450,J/(kg*K),Graphite at average temperature
+Char,Emissivity,0.9,-,Prescribed
+Reaction,Pre_exponential_Factor,32900000000.0,1/s,Arrhenius pyrolysis
+Reaction,Activation_Energy,131000.0,J/mol,
+Reaction,Heat_of_Pyrolysis,292000.0,J/kg,
+Reaction,Reaction_Order,1.26,-,
+Combustion,Heat_of_Combustion_Virgin,16600000.0,J/kg,Oxygen bomb calorimeter
+Combustion,Heat_of_Combustion_Char,32800000.0,J/kg,Heat of combustion of carbon
+Combustion,Heat_of_Combustion_Pyrolysate,14200000.0,J/kg,Weighted by char mass fraction
+Combustion,Radiant_Fraction,0.22,-,"Page 1172, Ref [21]"

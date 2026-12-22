@@ -1,0 +1,7 @@
+Test_No,Special_Conditions,Delay_after_141C_min,t_detect_141C_s,t_act_s,Q_act_MW,T_ceiling_act_C,Q_max_after_act_MW,Target_Max_Flux_kW_m2,E_tot_GJ,E_before_act_GJ,E_after_act_GJ,Equiv_Pallets_Consumed,T_trans_50m_pct,T_trans_1000m_pct,O2_min_1000m_pct,CO2_max_1000m_pct,CO_max_1000m_pct
+1,"Standard (steel shields, 10 mm/min deluge)",2,244,364,10.2,350,17.7,0.5,37.4,1.0,36.4,89,,40,20.2,0.65,0.144
+2,"Standard (steel shields, 10 mm/min deluge)",4,260,500,15.0,550,18.5,0.5,36.1,4.1,32.0,85,81,49,20.2,0.63,0.128
+3,"Standard (steel shields, 10 mm/min deluge)",8,318,798,20.2,680,15.2,0.6,33.0,6.0,27.0,78,89,39,20.0,0.83,0.152
+4,Tarpaulin on long sides,4,865,1105,16.3,498,11.0,0.6,39.4,1.9,37.5,93,79,37,20.1,0.71,0.11
+5,No front steel wind shield,4,197,437,28.0,950,39.6,2.0,57.8,3.1,54.7,137,42,7,18.6,2.35,0.35
+6,Free burn (main pipe coupling bolt failed),12,228,948,26.2,796,78.9,39.0,189.7,8.9,180.8,441,91,90,17.0,4.0,0.039

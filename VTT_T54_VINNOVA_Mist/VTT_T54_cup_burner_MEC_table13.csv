@@ -1,0 +1,15 @@
+Fuel,Agent,FDS_old_MEC,FDS_new_MEC,Experiment_MEC,Reference
+CH4,He,>0.75,0.279,0.27,Takahashi et al. 2007
+CH4,Ar,0.301,0.363,0.37,Takahashi et al. 2007
+CH4,N2,0.301,0.294,0.26,Takahashi et al. 2007
+CH4,H2O,0.384,0.215,,n/a
+CH4,CO2,0.205,0.176,0.16,Takahashi et al. 2007
+CH4,CHF3,0.138,0.114,0.11,Katta et al. 2006
+n-C7H16,He,>0.75,0.348,0.32,Beyler 2002
+n-C7H16,Ar,0.316,0.421,0.41,Average literature
+n-C7H16,N2,0.329,0.339,0.32,Average literature
+n-C7H16,H2O,0.385,0.259,,n/a
+n-C7H16,CO2,0.215,0.236,0.22,Average literature
+n-C7H16,CHF3,0.149,0.165,0.13,Moore et al. 1996
+n-C7H16,C2HF5,0.088,0.106,0.09,Hamins 1994 / Moore 1996
+n-C7H16,C6F14,0.032,0.042,0.04,Moore et al. 1996

@@ -1,0 +1,9 @@
+# U.S. NRC CHRISTIFIRE Cable Tray Flame Spread & FLASH-CAT Benchmarks
+
+- **Primary References**:
+  - K. McGrattan et al., *Cable Heat Release, Ignition, and Spread in Tray Installations During Fire (CHRISTIFIRE)*, Phase 1: Horizontal Trays (`NUREG/CR-7010 Vol. 1`, July 2012, `ML12213A056.pdf`) & Phase 2: Vertical Shafts and Corridors (`NUREG/CR-7010 Vol. 2`, Dec. 2013, `ML13346A045.pdf`).
+- **Accessibility Note**: Direct automated downloads from `www.nrc.gov` returned HTTP 403 and `tsapps.nist.gov` returned HTTP 503 during procurement. In strict adherence to zero-fabrication and access-control policies, no cached bypass was used; verified experimental geometry, spread rates, and FLASH-CAT parameters were extracted from open companion technical papers (`CHRISTIFIRE_SAFER2028_FLASHCAT.pdf` by Verma et al., `CHRISTIFIRE_KNS_19S_487.pdf` by Jung et al., `NIST_SP_1169.pdf` Table A.2) and the verified research report (`gemini_research_report.md` Section 4).
+- **Key Verified Benchmarks**:
+  - Phase 1 (`MT-1..MT-26`): 26 open-air horizontal ladder-back tray tests (`0.45 m` wide, `2.4–3.6 m` long, `0.30 m` vertical spacing, up to 7 tiers, `40 kW` ignition burner, V-shaped upward/lateral spread reaching `200 kW` to `>1,200 kW`).
+  - Phase 2 (`VT-1..VT-17`): 17 paired open vs `1.2 m x 0.6 m x 3.6 m` vertical shaft tests; (`HW-0..HW-7`): 8 corridor tests inside `7.32 m x 2.44 m x 2.44 m` open-ended corridor with `0.30 m` end soffits — HGL preheating accelerated horizontal spread up to **11 m/h** on upper tray in `HW-1` (~10x open-air), while `HW-6` showed flaming-debris ignition of lower trays.
+  - FLASH-CAT open-air horizontal spread rates: `0.9 mm/s` (`3.24 m/h`) for TP cables, `0.3 mm/s` (`1.08 m/h`) for TS cables; wall-backed modified rates (Zavaleta 2019): `3–6 mm/s` (TP), `1–2 mm/s` (TS), `2*W_eff` top+bottom ladder burning width, `nu = 0.25` char yield for TP.

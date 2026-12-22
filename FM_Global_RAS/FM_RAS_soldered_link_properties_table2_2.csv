@@ -1,0 +1,26 @@
+Category,Property,Symbol,Value,Unit
+Environmental,Ambient Temperature,T_amb,22.0,C
+Environmental,Initial Temperature,T_int,22.0,C
+Environmental,Stefan-Boltzmann Constant,sigma,5.67e-08,W/(m2*K4)
+Environmental,Convective HTC back,h_b,23.0,W/(m2*K)
+Environmental,Convective HTC front,h_f,23.0,W/(m2*K)
+Environmental,Best-fit Convective HTC (Fig 2-14),h_c_fit,24.1,W/(m2*K)
+Environmental,Absorptivity front (calibrated 0.867+/-0.013),alpha_f,0.876,-
+Environmental,Absorptivity back,alpha_b,0.876,-
+Geometry,Thickness nickel layer,L_1,0.127,mm
+Geometry,Thickness solder layer,L_2,0.0635,mm
+Nickel_Alloy,Density,rho_n,8280,kg/m3
+Nickel_Alloy,Specific Heat,c_p1,444,J/(kg*K)
+Nickel_Alloy,Thermal Conductivity,k_n,48,W/(m*K)
+Indalloy_158_Solder,Density,rho_s,9580,kg/m3
+Indalloy_158_Solder,Specific Heat (solid),c_ps,146,J/(kg*K)
+Indalloy_158_Solder,Specific Heat (liquid),c_pl,184,J/(kg*K)
+Indalloy_158_Solder,Latent heat of fusion,Delta_Hf,39800,J/kg
+Indalloy_158_Solder,Melting Temperature (solder alloy),T_m,77.5,C
+Indalloy_158_Solder,"Nominal Link Rating / Plateau (Fig 2-10, 2-14)",T_act,74.0,C
+Calculated,Combined Biot Number,Bi_comb,0.000174,-
+Calculated,Average Heat Capacity (solid) per m2,C_scomb,1023,J/(K*m2)
+Calculated,Average Heat Capacity (liquid) per m2,C_Lcomb,1046,J/(K*m2)
+Calculated,Total Mass Solder Layer per m2,m_s,0.608,kg/m2
+Calculated,Combined Density,rho_comb,8540.0,kg/m3
+Calculated,Combined Thermal Conductivity,k_comb,42.0,W/(m*K)

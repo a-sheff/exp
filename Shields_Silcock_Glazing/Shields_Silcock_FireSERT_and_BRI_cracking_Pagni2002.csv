@@ -1,0 +1,17 @@
+Campaign,Test_Group,Glass_Type,Thickness_mm,Shading_s_mm,Fire_or_Flux_Condition,Incident_Flux_kW_m2,Absorbed_Flux_kW_m2,Exp_Crack_Time_s,BREAK1_Calc_Time_s,Exp_DeltaT_K,Calc_DeltaT_K
+FireSERT_Shields_Silcock_Table6,Sg_1_to_3,Single_Float_6mm,6.0,20.0,0.6m_sq_methylated_spirits_pan,,,484,471,,
+FireSERT_Shields_Silcock_Table6,Sg_4_to_6,Single_Float_6mm,6.0,20.0,0.7m_sq_methylated_spirits_pan,,,288,290,,
+FireSERT_Shields_Silcock_Table6,Sg_7_to_10,Single_Float_6mm,6.0,20.0,0.8m_sq_methylated_spirits_pan,,,157,155,,
+FireSERT_Shields_Silcock_Table6,Sg_11_to_14,Single_Float_6mm,6.0,20.0,0.9m_sq_methylated_spirits_pan,,,108,111,,
+BRI_Harada_Table4,Tests_1_to_3,Float_3mm_unrestrained,3.0,15.0,Radiant_panel,5.48,3.56,207,196,45.3,66.7
+BRI_Harada_Table4,Tests_7_to_9,Float_3mm_unrestrained,3.0,15.0,Radiant_panel,6.69,4.35,144,144,53.3,66.7
+BRI_Harada_Table4,Tests_15_to_17,Float_3mm_unrestrained,3.0,15.0,Radiant_panel,9.11,5.92,90,95,57.9,66.7
+BRI_Harada_Table4,Tests_4_5_30,Float_3mm_restrained,3.0,15.0,Radiant_panel,5.45,3.54,231,198,43.2,66.7
+BRI_Harada_Table4,Tests_10_14_18_22_23,Float_3mm_restrained,3.0,15.0,Radiant_panel,7.4,4.81,128,124,55.0,66.7
+BRI_Harada_Table4,Tests_19_to_21,Float_3mm_restrained,3.0,15.0,Radiant_panel,9.09,5.91,81,95,51.9,66.7
+BRI_Harada_Table4,Tests_31_to_33,Wired_6.8mm,6.8,15.0,Radiant_panel,2.83,1.84,290,239,21.0,20.3
+BRI_Harada_Table4,Tests_38_to_40,Wired_6.8mm,6.8,15.0,Radiant_panel,5.41,3.52,101,113,22.0,20.3
+BRI_Harada_Table4,Tests_44_to_46,Wired_6.8mm,6.8,15.0,Radiant_panel,9.51,6.18,50,68,21.6,20.3
+UMD_Mowrer_Table5,G9_to_G12,Float_small_scale,3.0,15.0,Radiant_panel,7.33,4.76,143,150,,
+UMD_Mowrer_Table5,G3_to_G5,Float_small_scale,3.0,15.0,Radiant_panel,9.5,6.15,109,101,,
+UMD_Mowrer_Table5,G13_to_G16,Float_small_scale,3.0,15.0,Radiant_panel,12.55,8.16,61,69,,

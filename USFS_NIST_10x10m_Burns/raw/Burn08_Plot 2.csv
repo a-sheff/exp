@@ -1,0 +1,146 @@
+LABEL,ITEM,PLATFORM_TYPE,PLATFORM,LOC,SUBLOC,X,Y,Z,NOTES
+CT_Base,Center Tower,Center Tower,CT,1,1,5.495,5.417,0.328,z=Bottom of tower
+IR_CT,IR Camera,Center Tower,CT,1,1,6.36263,5.540249,7.208,
+KB_A1,Krem Box,Truss,A,1,1,1.989954,9.01188,1.889,
+KB_A2,Krem Box,Truss,A,2,1,4.236334,8.900266,1.87,
+KB_A3,Krem Box,Truss,A,3,1,7.437534,8.879698,1.872,
+KB_A4,Krem Box,Truss,A,4,1,9.980577,8.893174,1.864,
+KB_B1,Krem Box,Truss,B,1,1,1.298135,7.015724,1.754,
+KB_B2,Krem Box,Truss,B,2,1,4.195469,6.851305,1.713,
+KB_B3,Krem Box,Truss,B,3,1,7.482978,6.897997,1.735,
+KB_B4,Krem Box,Truss,B,4,1,9.879694,7.11505,1.764,
+KB_C1,Krem Box,Truss,C,1,1,1.287408,3.043527,1.62,
+KB_C2,Krem Box,Truss,C,2,1,4.226025,3.077501,1.612,
+KB_C3,Krem Box,Truss,C,3,1,7.349,3.067,1.678,
+KB_C4,Krem Box,Truss,C,4,1,9.68624,3.074502,1.688,
+KB_D1,Krem Box,Truss,D,1,1,1.194667,1.32936,1.678,
+KB_D2,Krem Box,Truss,D,2,1,4.25643,1.244315,1.667,
+KB_D3,Krem Box,Truss,D,3,1,7.460564,1.114076,1.649,
+KB_D4,Krem Box,Truss,D,4,1,9.669685,1.044379,1.654,
+PC_NE,Plot Corner,Ground,NE,1,1,10.065109,10.317067,0.174,z=Ground level
+PC_NW,Plot Corner,Ground,NW,1,1,0.0,10.254573,0.231,z=Ground level
+PC_SE,Plot Corner,Ground,SE,1,1,10.015601,-0.218708,0.0,z=Ground level
+PC_SW,Plot Corner,Ground,SW,1,1,0.0,0.0,0.081,z=Ground level
+PS_B2-1,Pressure Sensor,Truss,B,2,1,6.935433,6.823449,1.982,Bottom 
+PS_B2-2,Pressure Sensor,Truss,B,2,2,6.960516,6.656478,2.739,Top
+PS_B3-1,Pressure Sensor,Truss,B,3,1,3.602205,6.821791,1.918,Bottom 
+PS_B3-2,Pressure Sensor,Truss,B,3,2,3.658229,6.64988,2.747,Top
+PS_C2-1,Pressure Sensor,Truss,C,2,1,6.744979,3.036855,1.866,Bottom 
+PS_C2-2,Pressure Sensor,Truss,C,2,2,6.835492,3.084133,2.717,Top
+PS_C3-1,Pressure Sensor,Truss,C,3,1,3.557636,3.023744,1.822,Bottom 
+PS_C3-2,Pressure Sensor,Truss,C,3,2,3.632607,3.111983,2.661,Top
+Sonic_B1-1,Sonic,Truss,B,1,1,0.895307,6.916454,1.532,Boom B Bottom Sonic 1 (Sonic upside Down - Correction applied: U and W *-1)
+Sonic_B1-2,Sonic,Truss,B,1,2,0.943436,6.771623,3.227,Boom B Top Sonic 1
+Sonic_B2-1,Sonic,Truss,B,2,1,3.642843,6.86794,1.47,Boom B Bottom Sonic 2 (Sonic upside Down - Correction applied: U and W *-1)
+Sonic_B2-2,Sonic,Truss,B,2,2,3.695305,6.641534,3.202,Boom B Top Sonic 2
+Sonic_B3-1,Sonic,Truss,B,3,1,6.963848,6.903239,1.482,Boom B Bottom Sonic 3 (Sonic upside Down - Correction applied: U and W *-1)
+Sonic_B3-2,Sonic,Truss,B,3,2,6.992324,6.689286,3.204,Boom B Top Sonic 3
+Sonic_B4-1,Sonic,Truss,B,4,1,9.407973,7.054013,1.439,Boom B Bottom Sonic 4 (Sonic upside Down - Correction applied: U and W *-1)
+Sonic_B4-2,Sonic,Truss,B,4,2,9.434171,6.895232,3.188,Boom B Top Sonic 4
+Sonic_C1-1,Sonic,Truss,C,1,1,0.828596,3.039047,1.276,Boom C Bottom Sonic 1 (Sonic upside Down - Correction applied: U and W *-1)
+Sonic_C1-2,Sonic,Truss,C,1,2,0.828566,3.068922,3.04,Boom C Top Sonic 1
+Sonic_C2-1,Sonic,Truss,C,2,1,3.563,3.034,1.356,Boom C Bottom Sonic 2 (Sonic upside Down - Correction applied: U and W *-1)
+Sonic_C2-2,Sonic,Truss,C,2,2,3.609404,3.127162,3.111,Boom C Top Sonic 2
+Sonic_C3-1,Sonic,Truss,C,3,1,6.807372,3.067103,1.405,Boom C Bottom Sonic 3 (Sonic upside Down - Correction applied: U and W *-1)
+Sonic_C3-2,Sonic,Truss,C,3,2,6.823823,3.094047,3.139,Boom C Top Sonic 3
+Sonic_C4-1,Sonic,Truss,C,4,1,9.301775,3.052463,1.418,Boom C Bottom Sonic 4 (Sonic upside Down - Correction applied: U and W *-1)
+Sonic_C4-2,Sonic,Truss,C,4,2,9.281,3.069,3.184,Boom C Top Sonic 4
+Sonic_CT,Sonic,Center Tower,CT,1,1,4.713558,5.262211,8.357,
+TC_B1-1,Thermocouple,Truss,B,1,1,1.167057,7.116274,0.174,
+TC_B1-2,Thermocouple,Truss,B,1,2,1.167057,7.116274,0.224,
+TC_B1-3,Thermocouple,Truss,B,1,3,1.167057,7.116274,0.274,
+TC_B1-4,Thermocouple,Truss,B,1,4,1.167057,7.116274,0.374,
+TC_B1-5,Thermocouple,Truss,B,1,5,1.167057,7.116274,0.474,
+TC_B1-6,Thermocouple,Truss,B,1,6,1.167057,7.116274,0.674,
+TC_B1-7,Thermocouple,Truss,B,1,7,1.167057,7.116274,1.174,
+TC_B1a-1,Thermocouple,Truss,B,1a,1,2.341625,7.060801,0.233,
+TC_B1a-2,Thermocouple,Truss,B,1a,2,2.341625,7.060801,0.283,
+TC_B1a-3,Thermocouple,Truss,B,1a,3,2.341625,7.060801,0.333,
+TC_B1a-4,Thermocouple,Truss,B,1a,4,2.341625,7.060801,0.433,
+TC_B1a-5,Thermocouple,Truss,B,1a,5,2.341625,7.060801,0.533,
+TC_B1a-6,Thermocouple,Truss,B,1a,6,2.341625,7.060801,0.733,
+TC_B1a-7,Thermocouple,Truss,B,1a,7,2.341625,7.060801,1.233,
+TC_B2-1,Thermocouple,Truss,B,2,1,3.876515,7.151183,0.214,
+TC_B2-2,Thermocouple,Truss,B,2,2,3.876515,7.151183,0.264,
+TC_B2-3,Thermocouple,Truss,B,2,3,3.876515,7.151183,0.314,
+TC_B2-4,Thermocouple,Truss,B,2,4,3.876515,7.151183,0.414,
+TC_B2-5,Thermocouple,Truss,B,2,5,3.876515,7.151183,0.514,
+TC_B2-6,Thermocouple,Truss,B,2,6,3.876515,7.151183,0.714,
+TC_B2-7,Thermocouple,Truss,B,2,7,3.876515,7.151183,1.214,
+TC_B2a-1,Thermocouple,Truss,B,2a,1,5.684,7.067,0.173,
+TC_B2a-2,Thermocouple,Truss,B,2a,2,5.684,7.067,0.223,
+TC_B2a-3,Thermocouple,Truss,B,2a,3,5.684,7.067,0.273,
+TC_B2a-4,Thermocouple,Truss,B,2a,4,5.684,7.067,0.373,
+TC_B2a-5,Thermocouple,Truss,B,2a,5,5.684,7.067,0.473,
+TC_B2a-6,Thermocouple,Truss,B,2a,6,5.684,7.067,0.673,
+TC_B2a-7,Thermocouple,Truss,B,2a,7,5.684,7.067,1.173,
+TC_B3-1,Thermocouple,Truss,B,3,1,7.178,7.16,0.148,
+TC_B3-2,Thermocouple,Truss,B,3,2,7.178,7.16,0.198,
+TC_B3-3,Thermocouple,Truss,B,3,3,7.178,7.16,0.248,
+TC_B3-4,Thermocouple,Truss,B,3,4,7.178,7.16,0.348,
+TC_B3-5,Thermocouple,Truss,B,3,5,7.178,7.16,0.448,
+TC_B3-6,Thermocouple,Truss,B,3,6,7.178,7.16,0.648,
+TC_B3-7,Thermocouple,Truss,B,3,7,7.178,7.16,1.148,
+TC_B3a-1,Thermocouple,Truss,B,3a,1,8.34261,7.140773,0.173,
+TC_B3a-2,Thermocouple,Truss,B,3a,2,8.34261,7.140773,0.223,
+TC_B3a-3,Thermocouple,Truss,B,3a,3,8.34261,7.140773,0.273,
+TC_B3a-4,Thermocouple,Truss,B,3a,4,8.34261,7.140773,0.373,
+TC_B3a-5,Thermocouple,Truss,B,3a,5,8.34261,7.140773,0.473,
+TC_B3a-6,Thermocouple,Truss,B,3a,6,8.34261,7.140773,0.673,
+TC_B3a-7,Thermocouple,Truss,B,3a,7,8.34261,7.140773,1.173,
+TC_B4-1,Thermocouple,Truss,B,4,1,9.590253,7.26064,0.208,
+TC_B4-2,Thermocouple,Truss,B,4,2,9.590253,7.26064,0.258,
+TC_B4-3,Thermocouple,Truss,B,4,3,9.590253,7.26064,0.308,
+TC_B4-4,Thermocouple,Truss,B,4,4,9.590253,7.26064,0.408,
+TC_B4-5,Thermocouple,Truss,B,4,5,9.590253,7.26064,0.508,
+TC_B4-6,Thermocouple,Truss,B,4,6,9.590253,7.26064,0.708,
+TC_B4-7,Thermocouple,Truss,B,4,7,9.590253,7.26064,1.208,
+TC_C1-1,Thermocouple,Truss,C,1,1,1.10158,3.125318,0.058,
+TC_C1-2,Thermocouple,Truss,C,1,2,1.10158,3.125318,0.108,
+TC_C1-3,Thermocouple,Truss,C,1,3,1.10158,3.125318,0.158,
+TC_C1-4,Thermocouple,Truss,C,1,4,1.10158,3.125318,0.258,
+TC_C1-5,Thermocouple,Truss,C,1,5,1.10158,3.125318,0.358,
+TC_C1-7,Thermocouple,Truss,C,1,7,1.10158,3.125318,1.058,
+TC_C1a-1,Thermocouple,Truss,C,1a,1,2.547968,3.133046,0.073,
+TC_C1a-2,Thermocouple,Truss,C,1a,2,2.547968,3.133046,0.123,
+TC_C1a-3,Thermocouple,Truss,C,1a,3,2.547968,3.133046,0.173,
+TC_C1a-4,Thermocouple,Truss,C,1a,4,2.547968,3.133046,0.273,
+TC_C1a-5,Thermocouple,Truss,C,1a,5,2.547968,3.133046,0.373,
+TC_C1a-6,Thermocouple,Truss,C,1a,6,2.547968,3.133046,0.573,
+TC_C1a-7,Thermocouple,Truss,C,1a,7,2.547968,3.133046,1.073,
+TC_C2-1,Thermocouple,Truss,C,2,1,3.838623,3.160997,0.089,
+TC_C2-2,Thermocouple,Truss,C,2,2,3.838623,3.160997,0.139,
+TC_C2-3,Thermocouple,Truss,C,2,3,3.838623,3.160997,0.189,
+TC_C2-4,Thermocouple,Truss,C,2,4,3.838623,3.160997,0.289,
+TC_C2-5,Thermocouple,Truss,C,2,5,3.838623,3.160997,0.389,
+TC_C2-6,Thermocouple,Truss,C,2,6,3.838623,3.160997,0.589,
+TC_C2-7,Thermocouple,Truss,C,2,7,3.838623,3.160997,1.089,
+TC_C2a-1,Thermocouple,Truss,C,2a,1,5.562864,3.138483,0.049,
+TC_C2a-2,Thermocouple,Truss,C,2a,2,5.562864,3.138483,0.099,
+TC_C2a-3,Thermocouple,Truss,C,2a,3,5.562864,3.138483,0.149,
+TC_C2a-4,Thermocouple,Truss,C,2a,4,5.562864,3.138483,0.249,
+TC_C2a-5,Thermocouple,Truss,C,2a,5,5.562864,3.138483,0.349,
+TC_C2a-6,Thermocouple,Truss,C,2a,6,5.562864,3.138483,0.549,
+TC_C2a-7,Thermocouple,Truss,C,2a,7,5.562864,3.138483,1.049,
+TC_C3-1,Thermocouple,Truss,C,3,1,7.10072,3.197814,0.012,
+TC_C3-2,Thermocouple,Truss,C,3,2,7.10072,3.197814,0.062,
+TC_C3-3,Thermocouple,Truss,C,3,3,7.10072,3.197814,0.112,
+TC_C3-4,Thermocouple,Truss,C,3,4,7.10072,3.197814,0.212,
+TC_C3-5,Thermocouple,Truss,C,3,5,7.10072,3.197814,0.312,
+TC_C3-6,Thermocouple,Truss,C,3,6,7.10072,3.197814,0.512,
+TC_C3-7,Thermocouple,Truss,C,3,7,7.10072,3.197814,1.012,
+TC_C3a-1,Thermocouple,Truss,C,3a,1,8.231397,3.17021,0.016,
+TC_C3a-2,Thermocouple,Truss,C,3a,2,8.231397,3.17021,0.066,
+TC_C3a-3,Thermocouple,Truss,C,3a,3,8.231397,3.17021,0.116,
+TC_C3a-4,Thermocouple,Truss,C,3a,4,8.231397,3.17021,0.216,
+TC_C3a-5,Thermocouple,Truss,C,3a,5,8.231397,3.17021,0.316,
+TC_C3a-6,Thermocouple,Truss,C,3a,6,8.231397,3.17021,0.516,
+TC_C3a-7,Thermocouple,Truss,C,3a,7,8.231397,3.17021,1.016,
+TC_C4-1,Thermocouple,Truss,C,4,1,9.525199,3.197547,0.06,
+TC_C4-2,Thermocouple,Truss,C,4,2,9.525199,3.197547,0.11,
+TC_C4-3,Thermocouple,Truss,C,4,3,9.525199,3.197547,0.16,
+TC_C4-4,Thermocouple,Truss,C,4,4,9.525199,3.197547,0.26,
+TC_C4-5,Thermocouple,Truss,C,4,5,9.525199,3.197547,0.36,
+TC_C4-6,Thermocouple,Truss,C,4,6,9.525199,3.197547,0.56,
+TC_C4-7,Thermocouple,Truss,C,4,7,9.525199,3.197547,1.06,
+Tree_1,Tree,Ground,1,1,1,3.125846,5.404633,0.266,z=Ground level

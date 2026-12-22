@@ -1,0 +1,7 @@
+Mesh_Spec,Aperture_mm,Paper,Cotton,Crevice,Crevice_with_Paper
+4x4,5.72,SI_to_FI,SI,SI,SI_to_FI_paper_SI_OSB
+8x8,2.74,SI_to_FI,SI,SI,SI_to_FI_paper_SI_OSB
+10x10,2.00,SI_to_FI,SI,NI,SI_to_FI_paper_SI_OSB
+14x14,1.55,SI,SI,NI,SI_paper_SI_OSB
+16x16,1.35,SI,SI,NI,NI
+20x20,1.04,2_NI_1_SI,2_SI_1_NI,NI,NI

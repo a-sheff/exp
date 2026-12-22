@@ -1,0 +1,13 @@
+Cable_Class,Parameter,FLASHCAT_Open_Air_Value,Modified_Wall_Backed_Zavaleta2019,Unit,Source_Citation
+Thermoplastic_TP,Horizontal_Spread_Rate_VH,0.9,3.0 (trays 1-2) / 6.0 (trays 3-5),mm/s,Jung et al. KNS 19S-487 p.3 citing NUREG/CR-7010 & Zavaleta 2019
+Thermoplastic_TP,Horizontal_Spread_Rate_VH_m_h,3.24,10.8 (trays 1-2) / 21.6 (trays 3-5),m/h,Converted from mm/s (note HW-1 corridor reached 11 m/h)
+Thermoplastic_TP,Vertical_Tray_Ignition_Times_tig,"5,9,12,14,15 (or 1 min intervals wall)","1, 2, 3, 4, 5",min,Jung et al. KNS 19S-487 p.3
+Thermoplastic_TP,Char_Residue_Yield_nu,0.0,0.25,-,Jung et al. KNS 19S-487 p.3
+Thermoplastic_TP,THIEF_Failure_Threshold_Temp,200,200,C,NIST SP 1169 p.32 (CAROLFIRE)
+Thermoset_TS,Horizontal_Spread_Rate_VH,0.3,1.0 (trays 1-2) / 2.0 (trays 3-5),mm/s,Jung et al. KNS 19S-487 p.3 citing NUREG/CR-7010 & Zavaleta 2019
+Thermoset_TS,Horizontal_Spread_Rate_VH_m_h,1.08,3.6 (trays 1-2) / 7.2 (trays 3-5),m/h,Converted from mm/s
+Thermoset_TS,Vertical_Tray_Ignition_Times_tig,"5, 9, 12, 14, 15 (5-4-3-2-1 min intervals)","5, 9, 12, 14, 15",min,Jung et al. KNS 19S-487 p.3
+Thermoset_TS,THIEF_Failure_Threshold_Temp,400,400,C,NIST SP 1169 p.32 (CAROLFIRE)
+PE_PVC_PRISME3,Cone_Avg_HRRPUA_50kWm2,245,245,kW/m2,Verma et al. SAFER2028 p.1-2 (best-fit mean 279.5 kW/m2)
+PE_PVC_PRISME3,Cone_Avg_HRRPUA_75kWm2,314,314,kW/m2,"Verma et al. SAFER2028 p.1-2 (peak HRR -4%, t_peak +5%)"
+All_Ladder_Trays,Effective_Burning_Width_Factor,1*W (baseline),2*W_eff (top+bottom ladder faces),-,Verma et al. SAFER2028 p.1; Jung et al. KNS 19S-487 p.3

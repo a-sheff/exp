@@ -1,0 +1,8 @@
+Event,Clocktime
+background,12:34:00
+ignition,12:37:15
+IR start,12:39:38
+Thermal runaway,12:44:35
+Burner off,12:47:10
+IR end,13:24:38
+Stop,13:27:15

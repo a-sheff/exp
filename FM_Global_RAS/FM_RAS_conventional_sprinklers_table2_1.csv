@@ -1,0 +1,4 @@
+Sprinkler_ID,Orientation,Temp_Rating_C,K_Factor_lpm_bar05,Nominal_RTI_m05s05,Element_Type,Bulb_Liquid,Response_Type
+Sprinkler_A,pendent,74,360,24,soldered,N/A,QR
+Sprinkler_B,pendent,68,160,63,bulb,red,QR
+Sprinkler_C,pendent,141,160,153,bulb,blue,SR

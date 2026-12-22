@@ -1,0 +1,7 @@
+Substrate,Thermal_Conductivity_W_mK,Specific_Heat_kJ_kgK,Density_kg_m3,Thermal_Inertia_k_rho_c,Thermal_Effusivity,Thermal_Diffusivity_m2_s
+Concrete,1.4,0.88,2300,2830.0,53,0.000692
+Vinyl,0.19,1.47,1200,335.0,18,0.000108
+Wood_Plywood_OSB,0.17,2.38,545,221.0,15,0.000131
+Steel,60.5,0.43,7854,206000.0,454,0.0177
+Water,0.59,4.2,1000,2480.0,50,0.00014
+Gasoline_liquid,0.19,2.22,742,313.0,18,0.000115

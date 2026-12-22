@@ -1,0 +1,596 @@
+{
+  "files": [
+    {
+      "id": 58898272,
+      "name": "Exp_1_DRIVER.txt",
+      "size": 209852,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/58898272",
+      "supplied_md5": "a1bdcd291f5572f94c4d8799b3052d3a",
+      "computed_md5": "a1bdcd291f5572f94c4d8799b3052d3a",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 58898278,
+      "name": "Exp_1_DRIVER.zip",
+      "size": 2272235318,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/58898278",
+      "supplied_md5": "ba4e406b775c9625ae73176319f79815",
+      "computed_md5": "ba4e406b775c9625ae73176319f79815",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 58898302,
+      "name": "Exp_1_PASSENGER.txt",
+      "size": 218434,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/58898302",
+      "supplied_md5": "bb3821f732a2c99e27c98364f695f14e",
+      "computed_md5": "bb3821f732a2c99e27c98364f695f14e",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 58898305,
+      "name": "Exp_1_PASSENGER.zip",
+      "size": 2138357784,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/58898305",
+      "supplied_md5": "a664e6489a0a7c5fa619e35183c70281",
+      "computed_md5": "a664e6489a0a7c5fa619e35183c70281",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 58898518,
+      "name": "Exp_2_DRIVER.txt",
+      "size": 287760,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/58898518",
+      "supplied_md5": "bf22b386e7caed0ba4f6990517131f3f",
+      "computed_md5": "bf22b386e7caed0ba4f6990517131f3f",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 58898608,
+      "name": "Exp_2_DRIVER.zip",
+      "size": 1890512683,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/58898608",
+      "supplied_md5": "5c4aa35c7e81cb361c2481ff226452c9",
+      "computed_md5": "5c4aa35c7e81cb361c2481ff226452c9",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 58898521,
+      "name": "Exp_2_PASSENGER.txt",
+      "size": 299190,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/58898521",
+      "supplied_md5": "f7171c32e3867e2e1e1de4ea3b93ce37",
+      "computed_md5": "f7171c32e3867e2e1e1de4ea3b93ce37",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 58898599,
+      "name": "Exp_2_PASSENGER.zip",
+      "size": 1826841293,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/58898599",
+      "supplied_md5": "81c5ed514d4f086d6e5490c027687582",
+      "computed_md5": "81c5ed514d4f086d6e5490c027687582",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 58898524,
+      "name": "Exp_3_DRIVER.txt",
+      "size": 197642,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/58898524",
+      "supplied_md5": "28cc11d9d1a50c1fd24011e7d6db3283",
+      "computed_md5": "28cc11d9d1a50c1fd24011e7d6db3283",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 58898590,
+      "name": "Exp_3_DRIVER.zip",
+      "size": 1513615352,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/58898590",
+      "supplied_md5": "fc37a35be029beae42c51865fa488c46",
+      "computed_md5": "fc37a35be029beae42c51865fa488c46",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 58898527,
+      "name": "Exp_3_PASSENGER.txt",
+      "size": 205652,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/58898527",
+      "supplied_md5": "9cf5c08d7a671ab8cf84c9c537f365b6",
+      "computed_md5": "9cf5c08d7a671ab8cf84c9c537f365b6",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 58898575,
+      "name": "Exp_3_PASSENGER.zip",
+      "size": 1431737667,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/58898575",
+      "supplied_md5": "5573ec6552e1ee94735910df58d8d928",
+      "computed_md5": "5573ec6552e1ee94735910df58d8d928",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 58898530,
+      "name": "Exp_4_DRIVER.txt",
+      "size": 199051,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/58898530",
+      "supplied_md5": "39e07428c03af2aa166bbe8634ae6191",
+      "computed_md5": "39e07428c03af2aa166bbe8634ae6191",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 58898596,
+      "name": "Exp_4_DRIVER.zip",
+      "size": 1635165717,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/58898596",
+      "supplied_md5": "2a6d4cba11f86bf8a6cde9ad223d2d1e",
+      "computed_md5": "2a6d4cba11f86bf8a6cde9ad223d2d1e",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 58898533,
+      "name": "Exp_4_PASSENGER.txt",
+      "size": 206987,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/58898533",
+      "supplied_md5": "b5214f77871d79250d0fa6343d78f222",
+      "computed_md5": "b5214f77871d79250d0fa6343d78f222",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 58898602,
+      "name": "Exp_4_PASSENGER.zip",
+      "size": 1552704795,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/58898602",
+      "supplied_md5": "5b2436992be373e5c91ddeb56c3d5855",
+      "computed_md5": "5b2436992be373e5c91ddeb56c3d5855",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 58898536,
+      "name": "Exp_5_DRIVER.txt",
+      "size": 164468,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/58898536",
+      "supplied_md5": "3c13941310bcadb323a394067e0bf678",
+      "computed_md5": "3c13941310bcadb323a394067e0bf678",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 58898605,
+      "name": "Exp_5_DRIVER.zip",
+      "size": 1404151395,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/58898605",
+      "supplied_md5": "9b5117958a6116b399a0b30001caafe8",
+      "computed_md5": "9b5117958a6116b399a0b30001caafe8",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 58898539,
+      "name": "Exp_5_PASSENGER.txt",
+      "size": 171148,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/58898539",
+      "supplied_md5": "409a16a9c154803af189a5fb3270bbc2",
+      "computed_md5": "409a16a9c154803af189a5fb3270bbc2",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 58898593,
+      "name": "Exp_5_PASSENGER.zip",
+      "size": 1453424398,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/58898593",
+      "supplied_md5": "3567a8a7dccdbcc4e15186fb8d828a52",
+      "computed_md5": "3567a8a7dccdbcc4e15186fb8d828a52",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 58898542,
+      "name": "Exp_6_DRIVER.txt",
+      "size": 199643,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/58898542",
+      "supplied_md5": "44f1731eb65972ac1ea336e7b39bef0c",
+      "computed_md5": "44f1731eb65972ac1ea336e7b39bef0c",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 58898581,
+      "name": "Exp_6_DRIVER.zip",
+      "size": 1672224917,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/58898581",
+      "supplied_md5": "ad25d246bdf8fc5bfa5e17881b21f7c7",
+      "computed_md5": "ad25d246bdf8fc5bfa5e17881b21f7c7",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 58898545,
+      "name": "Exp_6_PASSENGER.txt",
+      "size": 207575,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/58898545",
+      "supplied_md5": "e2f06df49a9f5b9a833cdee23ad5ffdd",
+      "computed_md5": "e2f06df49a9f5b9a833cdee23ad5ffdd",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 58898578,
+      "name": "Exp_6_PASSENGER.zip",
+      "size": 1609815509,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/58898578",
+      "supplied_md5": "c457218c91130b69f45f90b343e7a586",
+      "computed_md5": "c457218c91130b69f45f90b343e7a586",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 58898548,
+      "name": "Exp_7_DRIVER.txt",
+      "size": 247260,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/58898548",
+      "supplied_md5": "08cc4736f6a512f785a176b3b88d810a",
+      "computed_md5": "08cc4736f6a512f785a176b3b88d810a",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 58898623,
+      "name": "Exp_7_DRIVER.zip",
+      "size": 2165456688,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/58898623",
+      "supplied_md5": "b7bb02e594478b8cde4f3cb848a69ab4",
+      "computed_md5": "b7bb02e594478b8cde4f3cb848a69ab4",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 58898551,
+      "name": "Exp_7_PASSENGER.txt",
+      "size": 257269,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/58898551",
+      "supplied_md5": "5f0a87aee183ea6df0aa42f24b0f7f52",
+      "computed_md5": "5f0a87aee183ea6df0aa42f24b0f7f52",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 58898620,
+      "name": "Exp_7_PASSENGER.zip",
+      "size": 1999884125,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/58898620",
+      "supplied_md5": "6a0a6499aa3b943e6fe29ea88f92d5f6",
+      "computed_md5": "6a0a6499aa3b943e6fe29ea88f92d5f6",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 58898554,
+      "name": "Exp_8_DRIVER.txt",
+      "size": 331228,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/58898554",
+      "supplied_md5": "a49fac37198b51b8457bd47ab1ddda10",
+      "computed_md5": "a49fac37198b51b8457bd47ab1ddda10",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 58898614,
+      "name": "Exp_8_DRIVER.zip",
+      "size": 2085410447,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/58898614",
+      "supplied_md5": "1a30f1ecdd31663b4cffc3d5b0303303",
+      "computed_md5": "1a30f1ecdd31663b4cffc3d5b0303303",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 58898557,
+      "name": "Exp_8_PASSENGER.txt",
+      "size": 344467,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/58898557",
+      "supplied_md5": "f847d850b5e609313b58b23b2c0e81b7",
+      "computed_md5": "f847d850b5e609313b58b23b2c0e81b7",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 58898611,
+      "name": "Exp_8_PASSENGER.zip",
+      "size": 2307056556,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/58898611",
+      "supplied_md5": "25c945badfe42fe7dc95f6cb9de5a260",
+      "computed_md5": "25c945badfe42fe7dc95f6cb9de5a260",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 58898560,
+      "name": "Exp_9_DRIVER.txt",
+      "size": 325903,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/58898560",
+      "supplied_md5": "5af976aafe1d0588da816a39eb6e4969",
+      "computed_md5": "5af976aafe1d0588da816a39eb6e4969",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 58898584,
+      "name": "Exp_9_DRIVER.zip",
+      "size": 1917768284,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/58898584",
+      "supplied_md5": "f5e927b5e2c80fc6ef4c630ce40c5a47",
+      "computed_md5": "f5e927b5e2c80fc6ef4c630ce40c5a47",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 58898563,
+      "name": "Exp_9_PASSENGER.txt",
+      "size": 339397,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/58898563",
+      "supplied_md5": "c74ae3b7c5a6748a41ab64b2b715602d",
+      "computed_md5": "c74ae3b7c5a6748a41ab64b2b715602d",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 58898617,
+      "name": "Exp_9_PASSENGER.zip",
+      "size": 2128182074,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/58898617",
+      "supplied_md5": "5bab688f35b0da2c92ba8e7b002e4919",
+      "computed_md5": "5bab688f35b0da2c92ba8e7b002e4919",
+      "mimetype": "application/zip"
+    }
+  ],
+  "folder_structure": {},
+  "authors": [
+    {
+      "id": 22463233,
+      "full_name": "Nathaniel G. Sauer",
+      "first_name": "Nathaniel G.",
+      "last_name": "Sauer",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": "0000-0002-1505-324X"
+    },
+    {
+      "id": 22463131,
+      "full_name": "Matthew J. DiDomizio",
+      "first_name": "Matthew J.",
+      "last_name": "DiDomizio",
+      "is_active": true,
+      "url_name": "Matthew_J_DiDomizio",
+      "orcid_id": "0000-0002-0472-4722"
+    },
+    {
+      "id": 22463231,
+      "full_name": "Richard M. Kesler",
+      "first_name": "Richard M.",
+      "last_name": "Kesler",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": "0000-0003-0446-3136"
+    },
+    {
+      "id": 22463234,
+      "full_name": "Shruti Ghanekar",
+      "first_name": "Shruti",
+      "last_name": "Ghanekar",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": "0000-0003-1191-576X"
+    },
+    {
+      "id": 22463220,
+      "full_name": "Parham Dehghani",
+      "first_name": "Parham",
+      "last_name": "Dehghani",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": "0000-0001-5100-4712"
+    },
+    {
+      "id": 22330871,
+      "full_name": "Gavin P. Horn",
+      "first_name": "Gavin P.",
+      "last_name": "Horn",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": "0000-0002-4364-9673"
+    },
+    {
+      "id": 20461591,
+      "full_name": "Adam Barowy",
+      "first_name": "Adam",
+      "last_name": "Barowy",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": "0000-0001-5448-4037"
+    }
+  ],
+  "custom_fields": [
+    {
+      "name": "List additional ULRI Institutes or Offices that collaborated on this work",
+      "value": [],
+      "settings": {
+        "options": [
+          "Chemical Insights Research Institute",
+          "Digital Safety Research Institute",
+          "Electrochemical Safety Research Institute",
+          "Fire Safety Research Institute",
+          "Library and Researcher Information Services",
+          "Materials Discovery Research Institute",
+          "Office of Chief Research Officer",
+          "Office of Partnerships",
+          "Office of Research Experiences & Education"
+        ],
+        "placeholder": "List additional ULRI Institutes or Offices",
+        "is_multiple": true
+      },
+      "field_type": "dropdown",
+      "order": null,
+      "is_mandatory": false
+    }
+  ],
+  "figshare_url": "https://ulri.figshare.com/articles/dataset/Plate_sensor_temperature_data_from_full-scale_fire_experiments_of_battery_electric_vehicles_and_internal_combustion_engine_vehicles/30402307",
+  "download_disabled": false,
+  "description": "<p dir=\"ltr\">Over time, the burning behavior of passenger vehicles has been influenced by continuous advancements in vehicle design, including changes in materials, manufacturing processes, and the integration of modern lithium-ion battery powertrains. Fire protection engineers, first responders, and other safety professionals currently lack sufficient data to determine whether existing fire protection system designs and firefighting practices effectively address the hazards associated with modern vehicle fires, or to adapt these approaches to any measurable changes in fire dynamics. In this study, a total of eighteen full-scale vehicle fire experiments were conducted in a laboratory environment to obtain a novel data set describing the fire size, thermal hazards, and evolved smoke and particulate species resulting from vehicle fires. The present data repository includes measurements from nine of these experiments in which vehicles were ignited in the engine compartment (gasoline vehicles) or under the battery packs (electric vehicles) using a 30 kW propane burner. In these experiments, plate sensors and infrared cameras were positioned along both the driver and passenger sides of the vehicles, and temperature over the surfaces of the plate sensors was measured over time using infrared thermography. Thermogram sequences were exported to comma-separated-value (CSV) files at a frequency of 1 Hz. These measurements can be used, in tandem with an inverse heat transfer model, to deduce the spatially and temporally varying heat flux to the surroundings of the burning vehicles. For additional details on this method, referred to as the HFITS method, please refer to the source publication (<a href=\"https://doi.org/10.1016/j.mex.2025.103327\" rel=\"noreferrer\" target=\"_blank\">10.1016/j.mex.2025.103327</a>). There are many potential uses of this data, but primary uses are expected to include revision of design criteria and guidance within the fire protection engineering community, strategic and tactical decision aids for vehicle fire incident operations, validation of existing (and development of new) fire behavior models, and guidance to vehicle manufacturers for improved fire safety design.</p>",
+  "funding": null,
+  "funding_list": [],
+  "version": 1,
+  "status": "public",
+  "size": 33008957928,
+  "created_date": "2025-10-23T12:19:31Z",
+  "modified_date": "2026-07-01T20:01:57Z",
+  "is_public": true,
+  "is_confidential": false,
+  "is_metadata_record": false,
+  "confidential_reason": "",
+  "metadata_reason": "",
+  "license": {
+    "value": 10,
+    "name": "CC BY-NC 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "tags": [
+    "heat transfer",
+    "electric vehicle",
+    "automobile",
+    "lithium-ion battery",
+    "combustion",
+    "temperature",
+    "FSRI",
+    "ULRI",
+    "Safety science",
+    "Safety research",
+    "Vehicle fire experiments",
+    "Thermogram sequences",
+    "Burning vehicles",
+    "Fire protection engineering",
+    "Vehicle fire incident operations",
+    "Fire behavior models"
+  ],
+  "keywords": [
+    "heat transfer",
+    "electric vehicle",
+    "automobile",
+    "lithium-ion battery",
+    "combustion",
+    "temperature",
+    "FSRI",
+    "ULRI",
+    "Safety science",
+    "Safety research",
+    "Vehicle fire experiments",
+    "Thermogram sequences",
+    "Burning vehicles",
+    "Fire protection engineering",
+    "Vehicle fire incident operations",
+    "Fire behavior models"
+  ],
+  "categories": [
+    {
+      "id": 33113,
+      "title": "Fire safety engineering",
+      "parent_id": 33092,
+      "path": "/32963/33092/33113",
+      "source_id": "400507",
+      "taxonomy_id": 102
+    },
+    {
+      "id": 31736,
+      "title": "Fire safety design",
+      "parent_id": 31712,
+      "path": "/31646/31712/31736",
+      "source_id": "330308",
+      "taxonomy_id": 102
+    },
+    {
+      "id": 33344,
+      "title": "Experimental methods in fluid flow, heat and mass transfer",
+      "parent_id": 33329,
+      "path": "/32963/33329/33344",
+      "source_id": "401205",
+      "taxonomy_id": 102
+    },
+    {
+      "id": 33008,
+      "title": "Hybrid and electric vehicles and powertrains",
+      "parent_id": 32993,
+      "path": "/32963/32993/33008",
+      "source_id": "400205",
+      "taxonomy_id": 102
+    }
+  ],
+  "references": [
+    "https://fsri.org/resources",
+    "https://doi.org/10.1016/j.dib.2026.112471"
+  ],
+  "has_linked_file": false,
+  "citation": "Sauer, Nathaniel G.; DiDomizio, Matthew J.; Kesler, Richard M.; Ghanekar, Shruti; Dehghani, Parham; Horn, Gavin P.; et al. (2025). Plate sensor temperature data from full-scale fire experiments of battery electric vehicles and internal combustion engine vehicles. UL Research Institutes. Dataset. https://doi.org/10.60752/102376.30402307.v1",
+  "related_materials": [
+    {
+      "id": 233461369,
+      "identifier": "https://fsri.org/resources",
+      "title": "Plate sensor temperature data from full-scale fire experiments of vehicles",
+      "relation": "IsCompiledBy",
+      "identifier_type": "URL",
+      "is_linkout": true,
+      "link": "https://fsri.org/resources"
+    },
+    {
+      "id": 281436296,
+      "identifier": "10.1016/j.dib.2026.112471",
+      "title": "",
+      "relation": "IsPartOf",
+      "identifier_type": "DOI",
+      "is_linkout": true,
+      "link": "https://doi.org/10.1016/j.dib.2026.112471"
+    }
+  ],
+  "is_embargoed": false,
+  "embargo_date": null,
+  "embargo_type": null,
+  "embargo_title": "",
+  "embargo_reason": "",
+  "embargo_options": [],
+  "id": 30402307,
+  "title": "Plate sensor temperature data from full-scale fire experiments of battery electric vehicles and internal combustion engine vehicles",
+  "doi": "10.60752/102376.30402307.v1",
+  "handle": "",
+  "url": "https://api.figshare.com/v2/articles/30402307",
+  "published_date": "2025-10-23T12:19:31Z",
+  "thumb": "https://ndownloader.figshare.com/article/30402307/thumb/30402307/thumb.png",
+  "defined_type": 3,
+  "defined_type_name": "dataset",
+  "group_id": 56261,
+  "url_private_api": "https://api.figshare.com/v2/account/articles/30402307",
+  "url_public_api": "https://api.figshare.com/v2/articles/30402307",
+  "url_private_html": "https://figshare.com/account/articles/30402307",
+  "url_public_html": "https://ulri.figshare.com/articles/dataset/Plate_sensor_temperature_data_from_full-scale_fire_experiments_of_battery_electric_vehicles_and_internal_combustion_engine_vehicles/30402307",
+  "timeline": {
+    "posted": "2025-10-23T12:19:31",
+    "firstOnline": "2025-10-23"
+  },
+  "resource_title": null,
+  "resource_doi": null
+}

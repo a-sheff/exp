@@ -1,0 +1,10 @@
+Study_Series,Case_ID,Tunnel_W_m,Tunnel_H_m,HRR_MW,Vent_Vel_m_s,Grid_dx_m,Backlayering_Length_m,Approx_yplus,Target_Note
+Issue_11495_OpeningPost,Grid_0.4m,,,50.0,,0.4,12.0,,FDS 6.x default; diverges under refinement (report Sec 3 & Issue #11495 body)
+Issue_11495_OpeningPost,Grid_0.2m,,,50.0,,0.2,34.0,,Backlayering nearly triples from 0.4 m to 0.2 m grid
+Issue_11495_OpeningPost,Grid_0.1m,,,50.0,,0.1,55.0,,Backlayering reaches 55 m at 0.1 m grid (non-convergent)
+Issue_11495_Comment26,Grid_A_0.5m,10.0,5.0,50.0,2.25,0.5,6.5,1000,NFPA 502 (2014) Vc=2.1 m/s free-stream / 2.3 m/s local; ~0 m exp backlayering at V>=Vc
+Issue_11495_Comment26,Grid_A1_0.25m_4.5m,10.0,5.0,50.0,2.25,0.25,8.5,500,"0.25 m up to 4.5 m upstream, 0.5 m elsewhere"
+Issue_11495_Comment26,Grid_A2_0.25m_unif,10.0,5.0,50.0,2.25,0.25,12.0,250,Uniform 0.25 m; implies Vc=2.6 m/s (+25% over NFPA 502)
+Issue_11495_Comment26,Grid_A3_0.125m_4.5m,10.0,5.0,50.0,2.25,0.125,4.0,160,Abrupt grid transition at 4.5 m upstream
+Issue_11495_Comment26,Grid_A4_0.125m_14.5m,10.0,5.0,50.0,2.25,0.125,12.0,200,0.125 m up to 14.5 m upstream
+Issue_11495_Comment13,Ceiling_Jet_Velocity_Bias,,,,,,,,FDS overpredicts peak tunnel ceiling-jet velocity by 60-70% (Comment #13 & FHWA-HIF-24-005)

@@ -1,0 +1,6 @@
+Test_ID,Date,Room_LxWxH_m,Opening_Area_m2,Opening_Height_m,Opening_Factor_m0p5,Gypsum_Layers_15p9mm,Exposed_Timber_m2,Exposed_Timber_pct,Exposed_Wall_Corner,Fuel_Load_MJ_m2,Amb_Temp_C,Amb_RH_pct,Wind_m_s,Flashover_min,Start_Decay_min,Fully_Dev_Duration_min,Stop_Time_min,ICC_4h_AutoExtinction,Peak_HRR_MW_Fig70,Peak_Avg_TCT_C_Fig49,TCT_60min_C_Fig49,TCT_120min_C_Fig49,TCT_240min_C_Fig49
+RISE_Test_1,2020-09-16,7.00x6.85x2.73,8.0,1.78,0.062,2,53.8,44.2,No,560,15.0,89,0.4,14,36,22,240,Pass,20.5,1130,400,120,50
+RISE_Test_2,2020-09-30,7.00x6.85x2.73,8.0,1.78,0.062,3,91.2,75.0,No,560,12.0,89,0.4,8,36,28,240,Pass,31.5,1150,560,250,100
+RISE_Test_3,2020-10-09,7.00x6.85x2.73,8.0,1.78,0.062,3,96.2,79.2,Yes,560,11.0,73,0.9,12,43,31,211,Fail_Regrowth_at_185min,33.0,1150,590,290,410_at_208min
+RISE_Test_4,2020-10-21,7.00x6.85x2.73,30.2,2.04,0.250,2,77.9,80.2,Yes,560,11.0,98,0.9,17,22,5,240,Pass,50.0,1180,230,70,25
+RISE_Test_5,2020-11-09,7.00x6.85x2.73,8.0,1.78,0.062,3,97.2,80.0,No,560,7.0,83,0.9,4,34,30,240,Pass,30.0,1150,580,270,110

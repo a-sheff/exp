@@ -1,0 +1,6 @@
+Time_Interval_s,t_start_s,t_end_s,Test_1_Active,Test_2_Active,Test_3_Active,Test_Average_Active,FireFOAM_Model_Active
+0-50,0,50,0,0,0,0.0,0
+50-100,50,100,2,1,1,1.3,1
+100-150,100,150,7,3,6,5.3,5
+150-200,150,200,7,3,6,5.4,5
+200-250,200,250,7,5,7,6.3,5

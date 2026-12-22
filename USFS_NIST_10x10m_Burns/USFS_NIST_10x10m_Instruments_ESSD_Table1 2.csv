@@ -1,0 +1,12 @@
+Data_Type,Parameter,Unit,Sampling_Hz,Instrument,Manufacturer
+Fuels,Moisture,pct,pre_post,Gravimetric,Lab
+Fuels,Structure_3D,m,pre_post,Faro Focus 3D X330 HDR TLS,Faro
+Flame,Gas_Temperature,C,10,Type-K KMTXL-IOM25G-150,Omega Engineering
+Flame,IR_Temperature,C,20,FLIR A655sc / FOL6 (100-650C),FLIR Systems
+Combustion,O2_CO2_CO,pct,1,TACO Crestline NDIR 7911 + AO2 CiTiceL,Crestline
+Combustion,Flow_Velocity_DP,Pa,1,SDP810-125Pa + 25mm Bi-Dir Probe,Sensirion
+Combustion,Mass_Loss,g,5,LAUMAS ISM75 Load Cell,Levantina
+Meteorology,3D_Wind_and_Virtual_T,m/s_and_C,10,RM Young 81000V 3D Sonic Anemometer,R.M. Young
+Meteorology,Air_Pressure,mbar,10,BMP180 / BMP280,Bosch
+Fire_Radiative_Power,Net_Radiative_Flux,kW/m2,1,Krem Box Dual-Band Radiometer,RIT
+Fire_Radiative_Power,Convective_Energy_Flux,kW/m2,1,Krem Box Convective Sensor,RIT

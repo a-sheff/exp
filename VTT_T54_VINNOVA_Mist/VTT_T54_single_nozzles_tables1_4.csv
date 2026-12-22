@@ -1,0 +1,5 @@
+Nozzle_ID,Type,Cone_Angle_deg,K_kg_s_Pa05,K_lpm_bar05_Table1,K_lpm_bar05_FDS_Table4,Pressure_MPa,FDS_Phi_deg,FDS_dm_um,FDS_gamma,FDS_sigma
+LN-2,Hollow-cone,74,4.09e-06,0.077,0.347,2.0,38,72,2.1,
+A,Full-cone,30,1.02e-05,0.2,0.2,7.0,10,83,2.9,0.4
+B,Full-cone,30,2.28e-05,0.43,0.433,7.0,12,79,2.26,0.5
+C,Full-cone,30,4.04e-05,0.77,0.767,7.0,14,102,2.59,0.52

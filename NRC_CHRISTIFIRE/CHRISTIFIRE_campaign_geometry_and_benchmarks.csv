@@ -1,0 +1,4 @@
+Phase,Series_ID,Config_Type,Num_Tests,Tray_Width_m,Tray_Length_m,Vertical_Spacing_m,Num_Tiers,Enclosure_Dims_m,Ignition_Burner_kW,Spread_Velocity_m_h,Peak_HRR_Range_kW,Source_Citation
+Phase_1,MT-1_to_MT-26,Open_Horizontal_Multi_Tray,26,0.45,2.4-3.6,0.3,1-7,Open_atmosphere_under_calorimeter,40,1.08-3.24 (0.3 TS / 0.9 TP mm/s FLASH-CAT),200-1200+,NUREG/CR-7010 Vol.1 (2012); Jung et al. KNS 19S-487 p.3; Research Report Sec.4
+Phase_2,VT-1_to_VT-17,Vertical_Tray_Open_vs_Shaft,17,0.45,3.6 (height),N/A,1-2,Open_vs_1.2x0.6x3.6_vertical_shaft,20-50,Vertical_upward_feedback,N/A_pdf_403,NUREG/CR-7010 Vol.2 (2013); Research Report Sec.4
+Phase_2,HW-0_to_HW-7,Horizontal_Corridor_with_Soffits,8,0.45,6.8 (corridor 7.32),0.30,2-3,7.32x2.44x2.44_with_0.30m_end_soffits,40,"Up_to_11.0 (HW-1_upper_tray, ~10x_open_air)",N/A_pdf_403,NUREG/CR-7010 Vol.2 (2013); Research Report Sec.4 (HW-1=11 m/h; HW-6 flaming debris lower-tray ignition)

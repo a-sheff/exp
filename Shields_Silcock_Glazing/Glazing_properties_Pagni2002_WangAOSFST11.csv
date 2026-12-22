@@ -1,0 +1,22 @@
+Glass_Type,Property,Value,Unit,Source_Citation
+Soda_Lime_Float,Density_rho,2500,kg/m3,Pagni 2002 IAFSS 7 p.12 (2500 +/- 100)
+Soda_Lime_Float,Specific_Heat_cp_50C,820,J/(kg*K),Pagni 2002 p.12 (750-950 for 0-300 C)
+Soda_Lime_Float,Thermal_Conductivity_k_50C,0.95,W/(m*K),Pagni 2002 p.12 (0.7-1.4 range)
+Soda_Lime_Float,Thermal_Diffusivity_alpha,4.6e-07,m2/s,Pagni 2002 p.12
+Soda_Lime_Float,Youngs_Modulus_E_50C,72.0,GPa,Pagni 2002 p.12 (73 GPa BRI Ref 12)
+Soda_Lime_Float,Linear_Thermal_Expansion_beta,9e-06,1/K,Pagni 2002 p.12 (9.0 +/- 0.5e-6 K^-1)
+Soda_Lime_Float,Poissons_Ratio_nu,0.23,-,Pagni 2002 p.12 (0.23 +/- 0.03)
+Soda_Lime_Float,Hemispherical_Emissivity_300K,0.9,-,Pagni 2002 p.11 (Table 3: 65% abs @ 1250 K flame)
+Soda_Lime_Float,Weibull_Lower_Limit_Sigma_u,38.0,MPa,Pagni 2002 p.13 (range 10-50 MPa; Shields fit 30 MPa)
+Clear_Float_Glass,Critical_Tensile_Strength,35.7,MPa,Yu Wang AOSFST 11 (Research Report Sec. 5 & Edinburgh index)
+Coated_Glass,Critical_Tensile_Strength,32.9,MPa,Yu Wang AOSFST 11 (cracking initiation ~80 C)
+Ground_Edge_Glass,Critical_Tensile_Strength,31.0,MPa,Yu Wang AOSFST 11 (Research Report Sec. 5)
+Coated_Float_Glass,Crack_Initiation_Temp,80.0,C,Yu Wang AOSFST 11 / Research Report Sec. 5
+Float_Glass_Fallout,Fallout_Critical_Flux,35.0,kW/m2,Yu Wang AOSFST 11 / Research Report Sec. 5 (447 C fallout)
+Float_Glass_Fallout,Fallout_Critical_Temp,447.0,C,Yu Wang AOSFST 11 / Research Report Sec. 5
+Float_Glass_MetalFrame,Post_Crack_Fallout_Fraction,<10,%,Gradual partial fallout in metal-framed float glass (Report Sec. 5)
+Tempered_Glass,Post_Crack_Fallout_Fraction,100.0,%,100% instant fallout within 1 s of cracking (Report Sec. 5)
+Tempered_Glass,Fallout_Delay_After_Crack,1.0,s,Complete disintegration & fallout within 1 s (Report Sec. 5)
+FireSERT_ISO_Window,Pane1_Pane2_Dimensions,0.85 x 0.85,m,"Pagni 2002 Fig. 4 p.16 (Shields, Silcock & Flood; Pane 3 = 0.85 x 0.40 m)"
+FireSERT_ISO_Window,Glass_Thickness_L,6.0,mm,"Pagni 2002 p.16 (Shields, Silcock & Flood)"
+FireSERT_ISO_Window,Edge_Shading_Width_s,20.0,mm,"Pagni 2002 p.16 (Shields, Silcock & Flood)"

@@ -1,0 +1,322 @@
+{
+  "files": [
+    {
+      "id": 69240100,
+      "name": "readme.pdf",
+      "size": 189991,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/69240100",
+      "supplied_md5": "4fa37e5c2c2f9f3ac947b32a0c0169a2",
+      "computed_md5": "4fa37e5c2c2f9f3ac947b32a0c0169a2",
+      "mimetype": "application/pdf"
+    },
+    {
+      "id": 69240097,
+      "name": "readme.md",
+      "size": 5142,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/69240097",
+      "supplied_md5": "5d5c820d88d1f69c153224632df9e3cc",
+      "computed_md5": "5d5c820d88d1f69c153224632df9e3cc",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 69270346,
+      "name": "schematic.pdf",
+      "size": 112084,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/69270346",
+      "supplied_md5": "5bed1d25d5cea1a4f62866ce57524e5f",
+      "computed_md5": "5bed1d25d5cea1a4f62866ce57524e5f",
+      "mimetype": "application/pdf"
+    },
+    {
+      "id": 69240094,
+      "name": "channel_list.csv",
+      "size": 6278,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/69240094",
+      "supplied_md5": "e20f85002c51649e63fcda357e3a727b",
+      "computed_md5": "e20f85002c51649e63fcda357e3a727b",
+      "mimetype": "text/csv"
+    },
+    {
+      "id": 69242359,
+      "name": "Experiment_1.zip",
+      "size": 12454745498,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/69242359",
+      "supplied_md5": "ca8c199745ce7684d9b0e67eefe0a134",
+      "computed_md5": "ca8c199745ce7684d9b0e67eefe0a134",
+      "mimetype": "undefined"
+    },
+    {
+      "id": 69266722,
+      "name": "Experiment_2.zip",
+      "size": 15100058303,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/69266722",
+      "supplied_md5": "765962f9499a625d96c0fdd9f72c5f84",
+      "computed_md5": "765962f9499a625d96c0fdd9f72c5f84",
+      "mimetype": "undefined"
+    },
+    {
+      "id": 69242020,
+      "name": "Experiment_3.zip",
+      "size": 8555656843,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/69242020",
+      "supplied_md5": "09871fd21e191817473b3c72aa254a49",
+      "computed_md5": "09871fd21e191817473b3c72aa254a49",
+      "mimetype": "undefined"
+    },
+    {
+      "id": 69241891,
+      "name": "Experiment_4.zip",
+      "size": 8906245821,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/69241891",
+      "supplied_md5": "9e310f09a7165eb78bc04b24ce29149c",
+      "computed_md5": "",
+      "mimetype": "undefined"
+    }
+  ],
+  "folder_structure": {},
+  "authors": [
+    {
+      "id": 22491704,
+      "full_name": "Nathaniel G. Sauer",
+      "first_name": "Nathaniel G.",
+      "last_name": "Sauer",
+      "is_active": true,
+      "url_name": "Nathaniel_G_Sauer",
+      "orcid_id": "0000-0002-1505-324X"
+    },
+    {
+      "id": 1333620,
+      "full_name": "Christian Vogt",
+      "first_name": "Christian",
+      "last_name": "Vogt",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 25091418,
+      "full_name": "Charles Fleischmann",
+      "first_name": "Charles",
+      "last_name": "Fleischmann",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": "0000-0001-6914-7885"
+    },
+    {
+      "id": 20461591,
+      "full_name": "Adam Barowy",
+      "first_name": "Adam",
+      "last_name": "Barowy",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": "0000-0001-5448-4037"
+    }
+  ],
+  "custom_fields": [
+    {
+      "name": "List additional ULRI Institutes or Offices that collaborated on this work",
+      "value": [],
+      "settings": {
+        "options": [
+          "Chemical Insights Research Institute",
+          "Digital Safety Research Institute",
+          "Electrochemical Safety Research Institute",
+          "Fire Safety Research Institute",
+          "Library and Researcher Information Services",
+          "Materials Discovery Research Institute",
+          "Office of Chief Research Officer",
+          "Office of Partnerships",
+          "Office of Research Experiences & Education"
+        ],
+        "placeholder": "List additional ULRI Institutes or Offices",
+        "is_multiple": true
+      },
+      "field_type": "dropdown",
+      "order": null,
+      "is_mandatory": false
+    }
+  ],
+  "figshare_url": "https://ulri.figshare.com/articles/dataset/Measurement_data_from_full-scale_fire_experiments_of_E-mobility_Devices_on_Passenger_Railcars/33968386",
+  "download_disabled": false,
+  "description": "<p dir=\"ltr\">This dataset is associated with the FSRI Study on the fire safety of E-mobility devices on passenger rail cars. More information can be found at <a href=\"https://fsri.org/research-update/report-examines-fire-safety-hazards-e-mobility-devices-passenger-railcars\" target=\"_blank\">FSRI.org</a>. The full project report can be found <a href=\"https://doi.org/10.60752/102376.32136697\" target=\"_blank\">here</a>.</p><p dir=\"ltr\"><a href=\"https://orcid.org/0000-0002-1505-324X\" target=\"_blank\">Nathaniel G. Sauer</a>: Conceptualization, methodology, software, investigation, data collection, data curation, writing, original draft preparation.<br><a href=\"https://orcid.org/0009-0008-9060-2182\" target=\"_blank\">Christian Vogt</a>: Data curation.<br><a href=\"https://orcid.org/0000-0001-6914-7885\" target=\"_blank\">Charles Fleischmann</a>: Conceptualization, methodology, investigation, resources, data collection, writing, supervision, original draft preparation.<br><a href=\"https://orcid.org/0000-0001-5448-4037\" target=\"_blank\">Adam Barowy</a>: Conceptualization, methodology, investigation, resources, data collection, writing, supervision, original draft preparation.</p><h3 dir=\"ltr\"><u>Introduction</u></h3><p dir=\"ltr\">This dataset contains the following data acquired over four full-scale experiments: time-series temperature, time-series heat flux, and time-series targeted gas species sampling analysis. Video and photographs are also provided.</p><p dir=\"ltr\"><b><i>Experimental Setup</i></b> Experiments were conducted in a single-level intercity commuter railcar. The overall dimensions of the railcar were 26.0 m (85 ft-4 in) in length, 3.2 m (10 ft-6 in) wide, and 3.9 m (12 ft-8 in) high. E-scooter or E-bike locations were chosen to be plausible locations used by passengers and can be seen in the accompanying experimental schematic.</p><p dir=\"ltr\"><b><i>Instrumentation</i></b> Data were recorded using a National Instruments cDAQ data acquisition system using a PXIe-1088 Chassis, PXIe-8861 Controller, PXIe-4353 Temperature Module, and PXIe-4308 Voltage Module. Samples were collected at a rate of 1 Hz. Video and gas concentration measurements were synchronized to the data acquisition system.</p><ul><li><b>Temperature.</b> Temperatures were measured using bare-bead, 1.25 mm (0.05 in), Chromel-Alumel (Type K) thermocouples with an estimated total expanded uncertainty of \u00b115%.</li><li><b>Heat Flux.</b> Heat flux measurements were obtained using four water-cooled Schmidt-Boelter total heat flux gauges with a typical uncertainty of \u00b18%.</li><li><b>Gas Concentrations.</b> Six gas concentration sampling ports were located at three locations in the aisle of the railcar, at 0.91 m (3 ft) and 1.51 m (5 ft) heights, and were analyzed via a paramagnetic alternating-pressure oxygen analyzer and a non-dispersive infrared combination carbon dioxide/carbon monoxide analyzer. The relative expanded uncertainty of the gas sensors was \u00b11%. An estimated uncertainty of \u00b112% was applied to the gas concentration measurements to account for non-uniformities in the sampling environment.</li><li><b>Video and Still Images.</b> Video footage was recorded at 4K resolution with cameras at 1.5 m (5 ft) height and at floor level. Still images were captured before and after experiments, as well as during notable events.</li></ul><h3 dir=\"ltr\"><u>Test Summary</u></h3><p dir=\"ltr\"><b>Table 1: Test Summary</b></p><code><pre><code>Code    EMV                 Location of EMV</code><br><code>------------------------------------------------------------</code><br><code>Exp 1   Folding scooter     Overhead luggage compartment</code><br><code>Exp 2   E-Bike              Luggage rack near rest room</code><br><code>Exp 3   Seated Scooter      Wheelchair parking area</code><br><code>Exp 4   Seated Scooter      Wheelchair parking area</code></pre></code><h3 dir=\"ltr\"><u>Repository Structure</u></h3><p dir=\"ltr\">This repository contains several subdirectories and file types. The following files are located in the root directory of the repository and contain information pertinent to the entire dataset.</p><h4 dir=\"ltr\"><b><i>Root Files</i></b></h4><ul><li><b>readme.md / readme.pdf</b> \u2014 Contains information about the data in the repository and experiments.</li><li><b>schematic.pdf</b> \u2014 Drawing showing battery device locations and sensor locations inside the railcar during experiments.</li><li><b>channel_list.csv</b> \u2014 Comma-separated values (CSV) descriptive list of all data channels during experiments. Describes the channel name, type, measurement unit, location, and height of each data stream available in the data files.</li></ul><h4 dir=\"ltr\"><b><i>Experiment Directories</i></b></h4><p dir=\"ltr\">The dataset is organized into one ZIP archive for each experiment. Each archive is named according to its corresponding experiment (e.g., <code>Experiment_1.zip</code>) and extracts to the directory structure shown below.</p><code><pre><code>Experiment_1/</code><br><code>\u251c\u2500\u2500 Data.csv</code><br><code>\u251c\u2500\u2500 Photos/</code><br><code>\u2514\u2500\u2500 Videos/</code><br><br><code>Experiment_2/</code><br><code>\u251c\u2500\u2500 Data.csv</code><br><code>\u251c\u2500\u2500 Photos/</code><br><code>\u2514\u2500\u2500 Videos/</code><br><br><code>Experiment_3/</code><br><code>\u2514\u2500\u2500 ...</code></pre></code><h4 dir=\"ltr\"><b><i>Contents</i></b></h4><ul><li><code><strong>Data.csv</strong></code> \u2014 Comma-separated values (CSV) file containing the time-series data for the experiment.</li><li><code><strong>Photos/</strong></code> \u2014 Directory containing <code>.jpg</code> photographs taken during the experiment.</li><li><code><strong>Videos/</strong></code> \u2014 Directory containing <code>.mp4</code> video recordings from each camera. An additional file, <code>Stream_x.mp4</code>, provides a synchronized compilation of selected camera views with audio.</li></ul><p></p>",
+  "funding": null,
+  "funding_list": [],
+  "version": 1,
+  "status": "public",
+  "size": 45017019960,
+  "created_date": "2026-09-23T21:40:29Z",
+  "modified_date": "2026-09-23T21:40:29Z",
+  "is_public": true,
+  "is_confidential": false,
+  "is_metadata_record": false,
+  "confidential_reason": "",
+  "metadata_reason": "",
+  "license": {
+    "value": 8,
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "tags": [
+    "rail commute",
+    "rail transit systems",
+    "lithium-ion battery",
+    "thermal runaway hazards",
+    "Thermal runaway hazard assessment",
+    "micro-mobility",
+    "Micro-mobility vehicle",
+    "battery fire",
+    "safety research",
+    "railcar fire",
+    "safety science",
+    "FSRI",
+    "Fire Safety Research Institute",
+    "UL Research Institutes",
+    "egress time",
+    "occupant tenability",
+    "passenger safety"
+  ],
+  "keywords": [
+    "rail commute",
+    "rail transit systems",
+    "lithium-ion battery",
+    "thermal runaway hazards",
+    "Thermal runaway hazard assessment",
+    "micro-mobility",
+    "Micro-mobility vehicle",
+    "battery fire",
+    "safety research",
+    "railcar fire",
+    "safety science",
+    "FSRI",
+    "Fire Safety Research Institute",
+    "UL Research Institutes",
+    "egress time",
+    "occupant tenability",
+    "passenger safety"
+  ],
+  "categories": [
+    {
+      "id": 32963,
+      "title": "Engineering",
+      "parent_id": 0,
+      "path": "/32963",
+      "source_id": "40",
+      "taxonomy_id": 102
+    },
+    {
+      "id": 32321,
+      "title": "Rail transportation and freight services",
+      "parent_id": 32300,
+      "path": "/32033/32300/32321",
+      "source_id": "350907",
+      "taxonomy_id": 102
+    },
+    {
+      "id": 33113,
+      "title": "Fire safety engineering",
+      "parent_id": 33092,
+      "path": "/32963/33092/33113",
+      "source_id": "400507",
+      "taxonomy_id": 102
+    },
+    {
+      "id": 31736,
+      "title": "Fire safety design",
+      "parent_id": 31712,
+      "path": "/31646/31712/31736",
+      "source_id": "330308",
+      "taxonomy_id": 102
+    },
+    {
+      "id": 33059,
+      "title": "Chemical and thermal processes in energy and combustion",
+      "parent_id": 33053,
+      "path": "/32963/33053/33059",
+      "source_id": "400402",
+      "taxonomy_id": 102
+    },
+    {
+      "id": 32162,
+      "title": "Occupational and workplace health and safety",
+      "parent_id": 32147,
+      "path": "/32033/32147/32162",
+      "source_id": "350505",
+      "taxonomy_id": 102
+    },
+    {
+      "id": 33935,
+      "title": "Public health",
+      "parent_id": 33752,
+      "path": "/33752/33935",
+      "source_id": "4206",
+      "taxonomy_id": 102
+    },
+    {
+      "id": 31430,
+      "title": "Nanotoxicology, health and safety",
+      "parent_id": 31415,
+      "path": "/31208/31415/31430",
+      "source_id": "320605",
+      "taxonomy_id": 102
+    }
+  ],
+  "references": [
+    "https://doi.org/10.60752/102376.32136697",
+    "https://fsri.org/research/examining-fire-safety-hazards-lithium-ion-battery-powered-e-mobility-devices-homes"
+  ],
+  "has_linked_file": false,
+  "citation": "Sauer, Nathaniel G.; Vogt, Christian; Fleischmann, Charles; Barowy, Adam (2026). Measurement data from full-scale fire experiments of E-mobility Devices on Passenger Railcars. UL Research Institutes. Dataset. https://doi.org/10.60752/102376.33968386.v1",
+  "related_materials": [
+    {
+      "id": 289041067,
+      "identifier": "10.60752/102376.32136697",
+      "title": "",
+      "relation": "IsPartOf",
+      "identifier_type": "DOI",
+      "is_linkout": false,
+      "link": "https://doi.org/10.60752/102376.32136697"
+    },
+    {
+      "id": 289041070,
+      "identifier": "https://fsri.org/research/examining-fire-safety-hazards-lithium-ion-battery-powered-e-mobility-devices-homes",
+      "title": "",
+      "relation": "IsCompiledBy",
+      "identifier_type": "URL",
+      "is_linkout": true,
+      "link": "https://fsri.org/research/examining-fire-safety-hazards-lithium-ion-battery-powered-e-mobility-devices-homes"
+    }
+  ],
+  "is_embargoed": false,
+  "embargo_date": null,
+  "embargo_type": null,
+  "embargo_title": "",
+  "embargo_reason": "",
+  "embargo_options": [],
+  "id": 33968386,
+  "title": "Measurement data from full-scale fire experiments of E-mobility Devices on Passenger Railcars",
+  "doi": "10.60752/102376.33968386.v1",
+  "handle": "",
+  "url": "https://api.figshare.com/v2/articles/33968386",
+  "published_date": "2026-09-23T21:40:29Z",
+  "thumb": "https://ndownloader.figshare.com/article/33968386/thumb/33968386/thumb.png",
+  "defined_type": 3,
+  "defined_type_name": "dataset",
+  "group_id": 56261,
+  "url_private_api": "https://api.figshare.com/v2/account/articles/33968386",
+  "url_public_api": "https://api.figshare.com/v2/articles/33968386",
+  "url_private_html": "https://figshare.com/account/articles/33968386",
+  "url_public_html": "https://ulri.figshare.com/articles/dataset/Measurement_data_from_full-scale_fire_experiments_of_E-mobility_Devices_on_Passenger_Railcars/33968386",
+  "timeline": {
+    "posted": "2026-09-23T21:40:29"
+  },
+  "resource_title": null,
+  "resource_doi": null
+}

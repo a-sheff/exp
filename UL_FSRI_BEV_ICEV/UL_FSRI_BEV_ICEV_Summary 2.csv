@@ -1,0 +1,10 @@
+Exp_ID,Vehicle_Type,Make_Model,Energy_Storage,HF_Panel_Dist,Burn_Duration_s,Initial_Mass_kg,Total_Mass_Loss_kg,Peak_30s_MLR_kg_s,Peak_30s_HRR_MW,Time_to_Peak_HRR_s,THR_from_MassLoss_MJ,Hc_Assumed_MJ_kg,Avg10s_Rows,Notes
+E-CB-F,EV,2021 Chevy Bolt EV LT,65 kWh,2.74 m (9 ft),8729.0,1639.5,342.6,0.4623,11.56,5544.0,8564,25.0,855,Freeburn to completion
+E-FM-F,EV,2022 Ford Mustang Mach E GT,91 kWh,2.74 m (9 ft),5203.0,2279.5,439.4,0.4854,12.14,3486.0,10985,25.0,515,Freeburn to completion
+E-HI-F,EV,2019 Hyundai Ioniq Limited,28 kWh,2.74 m (9 ft),5219.0,1500.8,316.8,0.3462,8.65,3042.0,7920,25.0,521,Freeburn to completion
+E-HK-F,EV,2020 Hyundai Kona SEL,65 kWh,2.74 m (9 ft),3748.0,2171.4,339.0,0.3583,8.96,157.0,8474,25.0,375,Freeburn to completion
+E-NL-F,EV,2019 Nissan Leaf S,40 kWh,2.74 m (9 ft),2989.0,1604.0,288.8,0.4863,12.16,546.0,7219,25.0,295,Freeburn to completion
+E-TM-F,EV,2022 Tesla Model 3 Long Range,82 kWh,2.74 m (9 ft),4608.0,1852.8,347.9,0.4443,11.11,4437.0,8697,25.0,510,Water suppression terminated test at 4608s
+G-HK-F2,ICEV,2020 Hyundai Kona SEL,50 L,2.74 m (9 ft),4360.0,1527.8,988.3,0.9793,24.48,1830.0,24708,25.0,437,Scale zero-glitch rows filtered
+G-HK-F,ICEV,2020 Hyundai Kona SEL,50 L,1.83 m (6 ft),3000.0,3196.1,286.3,0.3205,8.01,291.0,7158,25.0,309,Freeburn to completion
+G-TR-F,ICEV,2019 Toyotoa RAV4 XLE AWD,55 L,2.74 m (9 ft),4085.0,1673.8,308.8,0.7938,19.84,456.0,7721,25.0,409,Freeburn to completion

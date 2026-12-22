@@ -1,0 +1,13 @@
+Material,Thickness_mm,Initial_Wall_Temp_C,Gamma_kg_m_s,Exp_vq_mm_s,Source
+Stainless_Steel_304,1.0,303.6,0.0106,6.45,tierA_Yamanouchi_1968_JNST_5_547.pdf_p2_p8_Fig9
+Stainless_Steel_304,1.0,301.6,0.0212,9.73,tierA_Yamanouchi_1968_JNST_5_547.pdf_p2_p8_Fig9
+Stainless_Steel_304,1.0,429.6,0.0212,3.69,tierA_Yamanouchi_1968_JNST_5_547.pdf_p2_p8_Fig9
+Stainless_Steel_304,1.0,318.7,0.0354,9.02,tierA_Yamanouchi_1968_JNST_5_547.pdf_p2_p8_Fig9
+Stainless_Steel_304,1.0,437.9,0.0354,4.51,tierA_Yamanouchi_1968_JNST_5_547.pdf_p2_p8_Fig9
+Stainless_Steel_304,1.0,499.4,0.0354,3.10,tierA_Yamanouchi_1968_JNST_5_547.pdf_p2_p8_Fig9
+Stainless_Steel_304,1.0,300.1,0.1415,10.64,tierA_Yamanouchi_1968_JNST_5_547.pdf_p2_p8_Fig9
+Stainless_Steel_304,1.0,398.4,0.1415,6.12,tierA_Yamanouchi_1968_JNST_5_547.pdf_p2_p8_Fig9
+Stainless_Steel_304,1.0,498.8,0.1415,4.24,tierA_Yamanouchi_1968_JNST_5_547.pdf_p2_p8_Fig9
+Stainless_Steel_304,1.0,299.5,0.3537,24.75,tierA_Yamanouchi_1968_JNST_5_547.pdf_p2_p8_Fig9
+Stainless_Steel_304,1.0,400.1,0.3537,10.88,tierA_Yamanouchi_1968_JNST_5_547.pdf_p2_p8_Fig9
+Stainless_Steel_304,1.0,549.9,0.3537,5.38,tierA_Yamanouchi_1968_JNST_5_547.pdf_p2_p8_Fig9

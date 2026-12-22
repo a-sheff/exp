@@ -1,0 +1,441 @@
+{
+  "files": [
+    {
+      "id": 65152383,
+      "name": "results_01.csv",
+      "size": 258638,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/65152383",
+      "supplied_md5": "af30636bcb570ace2fee26d5c493405f",
+      "computed_md5": "af30636bcb570ace2fee26d5c493405f",
+      "mimetype": "text/csv"
+    },
+    {
+      "id": 65152386,
+      "name": "results_02.csv",
+      "size": 259559,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/65152386",
+      "supplied_md5": "1ceb9b16aaece04edeae62b22af736f8",
+      "computed_md5": "1ceb9b16aaece04edeae62b22af736f8",
+      "mimetype": "text/csv"
+    },
+    {
+      "id": 65152389,
+      "name": "results_03.csv",
+      "size": 234905,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/65152389",
+      "supplied_md5": "e6d037c22341239933b282765b4c227f",
+      "computed_md5": "e6d037c22341239933b282765b4c227f",
+      "mimetype": "text/csv"
+    },
+    {
+      "id": 65152392,
+      "name": "results_04.csv",
+      "size": 264818,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/65152392",
+      "supplied_md5": "8afc082b7b378a1061fd3e6590e93196",
+      "computed_md5": "8afc082b7b378a1061fd3e6590e93196",
+      "mimetype": "text/csv"
+    },
+    {
+      "id": 65152395,
+      "name": "results_05.csv",
+      "size": 268306,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/65152395",
+      "supplied_md5": "cb1347fb982e2dc0875caaf145eab4ec",
+      "computed_md5": "cb1347fb982e2dc0875caaf145eab4ec",
+      "mimetype": "text/csv"
+    },
+    {
+      "id": 65152398,
+      "name": "results_06.csv",
+      "size": 247679,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/65152398",
+      "supplied_md5": "d2c6fe8d85b64c86e3bda92f23554009",
+      "computed_md5": "d2c6fe8d85b64c86e3bda92f23554009",
+      "mimetype": "text/csv"
+    },
+    {
+      "id": 65152401,
+      "name": "results_07.csv",
+      "size": 272993,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/65152401",
+      "supplied_md5": "9252180b6d318e330210087498073826",
+      "computed_md5": "9252180b6d318e330210087498073826",
+      "mimetype": "text/csv"
+    },
+    {
+      "id": 65152404,
+      "name": "results_08.csv",
+      "size": 215429,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/65152404",
+      "supplied_md5": "e52448ce62c6300f68735a10e6fcb29b",
+      "computed_md5": "e52448ce62c6300f68735a10e6fcb29b",
+      "mimetype": "text/csv"
+    },
+    {
+      "id": 65152407,
+      "name": "results_09.csv",
+      "size": 557361,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/65152407",
+      "supplied_md5": "a2310d332664a15af707f371d9d5d0db",
+      "computed_md5": "a2310d332664a15af707f371d9d5d0db",
+      "mimetype": "text/csv"
+    },
+    {
+      "id": 65152410,
+      "name": "results_10.csv",
+      "size": 570825,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/65152410",
+      "supplied_md5": "27898cd6015487766c5531cadfe06f74",
+      "computed_md5": "27898cd6015487766c5531cadfe06f74",
+      "mimetype": "text/csv"
+    },
+    {
+      "id": 65152413,
+      "name": "results_11.csv",
+      "size": 869332,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/65152413",
+      "supplied_md5": "78c77e55c2bfe09c5909b6066c386275",
+      "computed_md5": "78c77e55c2bfe09c5909b6066c386275",
+      "mimetype": "text/csv"
+    },
+    {
+      "id": 65152416,
+      "name": "results_12.csv",
+      "size": 442691,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/65152416",
+      "supplied_md5": "abadf3a11c7e235eb5c9ed077c78edae",
+      "computed_md5": "abadf3a11c7e235eb5c9ed077c78edae",
+      "mimetype": "text/csv"
+    },
+    {
+      "id": 65152419,
+      "name": "results_13.csv",
+      "size": 616301,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/65152419",
+      "supplied_md5": "0bdfa01d73715c8073c32489c3b88390",
+      "computed_md5": "0bdfa01d73715c8073c32489c3b88390",
+      "mimetype": "text/csv"
+    },
+    {
+      "id": 65152422,
+      "name": "results_14.csv",
+      "size": 307779,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/65152422",
+      "supplied_md5": "ba07aefee666aadab6f30294062c8250",
+      "computed_md5": "ba07aefee666aadab6f30294062c8250",
+      "mimetype": "text/csv"
+    },
+    {
+      "id": 65152425,
+      "name": "results_15.csv",
+      "size": 168876,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/65152425",
+      "supplied_md5": "6eb59e04931b1f8a51651d7f8b6c0157",
+      "computed_md5": "6eb59e04931b1f8a51651d7f8b6c0157",
+      "mimetype": "text/csv"
+    },
+    {
+      "id": 65152428,
+      "name": "results_16.csv",
+      "size": 267019,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/65152428",
+      "supplied_md5": "237d6e0924b16bac966b5b664c8c973f",
+      "computed_md5": "237d6e0924b16bac966b5b664c8c973f",
+      "mimetype": "text/csv"
+    },
+    {
+      "id": 65152431,
+      "name": "results_17.csv",
+      "size": 232672,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/65152431",
+      "supplied_md5": "a3a8ed6a2919be546deefaaadf49a488",
+      "computed_md5": "a3a8ed6a2919be546deefaaadf49a488",
+      "mimetype": "text/csv"
+    },
+    {
+      "id": 65152434,
+      "name": "results_18.csv",
+      "size": 220509,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/65152434",
+      "supplied_md5": "74c83fe00e32b1770c03cc21730be8a1",
+      "computed_md5": "74c83fe00e32b1770c03cc21730be8a1",
+      "mimetype": "text/csv"
+    },
+    {
+      "id": 65152437,
+      "name": "results_19.csv",
+      "size": 652664,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/65152437",
+      "supplied_md5": "1351a83b3566cb5052a675057d09c4a7",
+      "computed_md5": "1351a83b3566cb5052a675057d09c4a7",
+      "mimetype": "text/csv"
+    },
+    {
+      "id": 65152440,
+      "name": "results_20.csv",
+      "size": 670878,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/65152440",
+      "supplied_md5": "2113d0a08c1b222bef1fe463e45bbeed",
+      "computed_md5": "2113d0a08c1b222bef1fe463e45bbeed",
+      "mimetype": "text/csv"
+    },
+    {
+      "id": 65152443,
+      "name": "results_21.csv",
+      "size": 723129,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/65152443",
+      "supplied_md5": "9826f04a2fa9facd8db3fe26a3271bdb",
+      "computed_md5": "9826f04a2fa9facd8db3fe26a3271bdb",
+      "mimetype": "text/csv"
+    }
+  ],
+  "folder_structure": {},
+  "authors": [
+    {
+      "id": 23757845,
+      "full_name": "Jonathan Hodges",
+      "first_name": "Jonathan",
+      "last_name": "Hodges",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": "0000-0001-6830-0622"
+    },
+    {
+      "id": 24311400,
+      "full_name": "Ankit Sharma",
+      "first_name": "Ankit",
+      "last_name": "Sharma",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": "0000-0002-6281-6721"
+    },
+    {
+      "id": 24311321,
+      "full_name": "Graham Knapp",
+      "first_name": "Graham",
+      "last_name": "Knapp",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    }
+  ],
+  "custom_fields": [
+    {
+      "name": "List additional ULRI Institutes or Offices that collaborated on this work",
+      "value": [],
+      "settings": {
+        "options": [
+          "Chemical Insights Research Institute",
+          "Digital Safety Research Institute",
+          "Electrochemical Safety Research Institute",
+          "Fire Safety Research Institute",
+          "Library and Researcher Information Services",
+          "Materials Discovery Research Institute",
+          "Office of Chief Research Officer",
+          "Office of Partnerships",
+          "Office of Research Experiences & Education"
+        ],
+        "placeholder": "List additional ULRI Institutes or Offices",
+        "is_multiple": true
+      },
+      "field_type": "dropdown",
+      "order": null,
+      "is_mandatory": false
+    }
+  ],
+  "figshare_url": "https://ulri.figshare.com/articles/dataset/Test_Data_from_Surface_Radiation_Measurement_in_Turbulent_Diffusion_Flames/32516796",
+  "download_disabled": false,
+  "description": "<p dir=\"ltr\">This dataset includes time series heat flux data collected from wall fire experiments presented in the paper \"Surface Radiation Measurement in Turbulent Diffusion Flames\". Each CSV file contains data from one experiment corresponding to a single row from Table 2. The heat flux data are in kW/m2, the HRR data in kW, and the time in seconds. The location of the measurements are described in paper.</p>",
+  "funding": "This work was funded in part by the National Institute of Standards and Technology (NIST) under contract NIST\nGrant No. 60NANB23D252 and 60NANB24D177.",
+  "funding_list": [
+    {
+      "id": 30293223,
+      "title": "This work was funded in part by the National Institute of Standards and Technology (NIST) under contract NIST\nGrant No. 60NANB23D252 and 60NANB24D177.",
+      "grant_code": "",
+      "funder_name": null,
+      "is_user_defined": 1
+    }
+  ],
+  "version": 1,
+  "status": "public",
+  "size": 8322363,
+  "created_date": "2026-06-30T14:48:25Z",
+  "modified_date": "2026-06-30T14:48:26Z",
+  "is_public": true,
+  "is_confidential": false,
+  "is_metadata_record": false,
+  "confidential_reason": "",
+  "metadata_reason": "",
+  "license": {
+    "value": 8,
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "tags": [
+    "FSRI",
+    "ULRI",
+    "Safety Science",
+    "Safety Research",
+    "Heat Transfer",
+    "Convection",
+    "Radiation",
+    "Heat Flux",
+    "Fire",
+    "Experiments",
+    "Heat Release Rate (HRR)",
+    "Computational Fluid Dynamics (CFD)",
+    "Blocked Convection",
+    "Varied Convection",
+    "Non-Reacting Exposure",
+    "Varied Surface Absorptivity",
+    "Vertical Wall Fire",
+    "Natural Gas",
+    "Methane",
+    "Propane",
+    "Modeling"
+  ],
+  "keywords": [
+    "FSRI",
+    "ULRI",
+    "Safety Science",
+    "Safety Research",
+    "Heat Transfer",
+    "Convection",
+    "Radiation",
+    "Heat Flux",
+    "Fire",
+    "Experiments",
+    "Heat Release Rate (HRR)",
+    "Computational Fluid Dynamics (CFD)",
+    "Blocked Convection",
+    "Varied Convection",
+    "Non-Reacting Exposure",
+    "Varied Surface Absorptivity",
+    "Vertical Wall Fire",
+    "Natural Gas",
+    "Methane",
+    "Propane",
+    "Modeling"
+  ],
+  "categories": [
+    {
+      "id": 33113,
+      "title": "Fire safety engineering",
+      "parent_id": 33092,
+      "path": "/32963/33092/33113",
+      "source_id": "400507",
+      "taxonomy_id": 102
+    },
+    {
+      "id": 33059,
+      "title": "Chemical and thermal processes in energy and combustion",
+      "parent_id": 33053,
+      "path": "/32963/33053/33059",
+      "source_id": "400402",
+      "taxonomy_id": 102
+    },
+    {
+      "id": 33329,
+      "title": "Fluid mechanics and thermal engineering",
+      "parent_id": 32963,
+      "path": "/32963/33329",
+      "source_id": "4012",
+      "taxonomy_id": 102
+    },
+    {
+      "id": 33344,
+      "title": "Experimental methods in fluid flow, heat and mass transfer",
+      "parent_id": 33329,
+      "path": "/32963/33329/33344",
+      "source_id": "401205",
+      "taxonomy_id": 102
+    },
+    {
+      "id": 33599,
+      "title": "Other engineering",
+      "parent_id": 32963,
+      "path": "/32963/33599",
+      "source_id": "4099",
+      "taxonomy_id": 102
+    },
+    {
+      "id": 31913,
+      "title": "Structure and dynamics of materials",
+      "parent_id": 31892,
+      "path": "/31817/31892/31913",
+      "source_id": "340307",
+      "taxonomy_id": 102
+    },
+    {
+      "id": 33503,
+      "title": "Mechanical engineering",
+      "parent_id": 32963,
+      "path": "/32963/33503",
+      "source_id": "4017",
+      "taxonomy_id": 102
+    }
+  ],
+  "references": [
+    "https://fsri.org/research/fire-modeling-development-and-validation"
+  ],
+  "has_linked_file": false,
+  "citation": "Hodges, Jonathan; Sharma, Ankit; Knapp, Graham (2026). Test Data from Surface Radiation Measurement in Turbulent Diffusion Flames. UL Research Institutes. Dataset. https://doi.org/10.60752/102376.32516796.v1",
+  "related_materials": [
+    {
+      "id": 281304863,
+      "identifier": "https://fsri.org/research/fire-modeling-development-and-validation",
+      "title": "",
+      "relation": "IsPartOf",
+      "identifier_type": "URL",
+      "is_linkout": true,
+      "link": "https://fsri.org/research/fire-modeling-development-and-validation"
+    }
+  ],
+  "is_embargoed": false,
+  "embargo_date": null,
+  "embargo_type": null,
+  "embargo_title": "",
+  "embargo_reason": "",
+  "embargo_options": [],
+  "id": 32516796,
+  "title": "Test Data from Surface Radiation Measurement in Turbulent Diffusion Flames",
+  "doi": "10.60752/102376.32516796.v1",
+  "handle": "",
+  "url": "https://api.figshare.com/v2/articles/32516796",
+  "published_date": "2026-06-30T14:48:25Z",
+  "thumb": "https://ndownloader.figshare.com/article/32516796/thumb/32516796/thumb.png",
+  "defined_type": 3,
+  "defined_type_name": "dataset",
+  "group_id": 56261,
+  "url_private_api": "https://api.figshare.com/v2/account/articles/32516796",
+  "url_public_api": "https://api.figshare.com/v2/articles/32516796",
+  "url_private_html": "https://figshare.com/account/articles/32516796",
+  "url_public_html": "https://ulri.figshare.com/articles/dataset/Test_Data_from_Surface_Radiation_Measurement_in_Turbulent_Diffusion_Flames/32516796",
+  "timeline": {
+    "posted": "2026-06-30T14:48:25"
+  },
+  "resource_title": null,
+  "resource_doi": null
+}

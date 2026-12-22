@@ -1,0 +1,6 @@
+Spray_Head_ID,Centre_Nozzle,Perimeter_Nozzle,Num_Perimeter_Nozzles,Perimeter_Angle_deg
+SH1,A,A,6,60
+SH2,C,B,6,60
+SH3,B,A,8,45
+SH4,B,B,8,45
+SH5,B,B,8,30

@@ -1,0 +1,20 @@
+Crib_Type,Mode,Density_Low_gpm_ft2,Density_High_gpm_ft2,Density_Avg_gpm_ft2,Density_Avg_mm_min,Density_Avg_mm_s,Water_Applied_Time_s,Total_Water_gal_ft2,Crib_Weight_lb,Crib_Weight_kg,Dist_Sprk_to_Crib_in,Dist_Sprk_to_Crib_m,Notes
+Single_Crib_8layer_0.30m,free_burn,0.0,0.0,0.0,0.0,0.0,0.0,0.0,45.9,20.82,N/A,N/A,0.20-0.27 MW steady HRR
+Single_Crib_8layer_0.30m,sprinklered,0.02,0.021,0.02,0.82,0.0137,1270,0.423,45.1,20.46,66,1.68,Almost no effect on overall burning
+Single_Crib_8layer_0.30m,sprinklered,0.033,0.045,0.039,1.59,0.0265,1200,0.78,54.2,24.58,94,2.39,
+Single_Crib_8layer_0.30m,sprinklered,0.054,0.06,0.058,2.36,0.0393,700,0.676,46.4,21.05,66,1.68,
+Single_Crib_8layer_0.30m,sprinklered,0.055,0.066,0.061,2.49,0.0415,480,0.488,44.1,20.0,69,1.75,
+Single_Crib_8layer_0.30m,sprinklered,0.046,0.106,0.078,3.18,0.053,730,0.949,46.7,21.18,69,1.75,
+Single_Crib_8layer_0.30m,sprinklered,0.075,0.091,0.084,3.42,0.057,510,0.714,44.1,20.0,69,1.75,
+Single_Crib_8layer_0.30m,sprinklered,0.091,0.107,0.099,4.03,0.0672,270,0.446,55.0,24.95,66,1.68,
+Single_Crib_8layer_0.30m,sprinklered,0.112,0.126,0.119,4.85,0.0808,230,0.456,54.9,24.9,66,1.68,
+Single_Crib_8layer_0.30m,sprinklered,0.112,0.141,0.126,5.13,0.0855,240,0.504,54.6,24.77,66,1.68,
+Single_Crib_8layer_0.30m,sprinklered,0.105,0.154,0.13,5.3,0.0883,140,0.303,47.0,21.32,94,2.39,
+Single_Crib_8layer_0.30m,sprinklered,0.169,0.205,0.196,7.99,0.1332,100,0.326,50.4,22.86,66,1.68,
+Double_Crib_16layer_0.61m,free_burn,0.0,0.0,0.0,0.0,0.0,0.0,0.0,96.6,43.82,N/A,N/A,0.42-0.50 MW steady HRR (45 kg nominal)
+Double_Crib_16layer_0.61m,sprinklered,0.02,0.023,0.021,0.86,0.014,1151,0.403,95.7,43.41,66,1.68,NISTIR 4833 Fig 2: 0.014 mm/s
+Double_Crib_16layer_0.61m,sprinklered,0.054,0.06,0.058,2.36,0.039,1240,1.199,89.4,40.55,66,1.68,NISTIR 4833 Fig 2: 0.039 mm/s
+Double_Crib_16layer_0.61m,sprinklered,0.091,0.103,0.097,3.95,0.066,1140,1.843,104.5,47.4,66,1.68,NISTIR 4833 Fig 2 & 3 fit: 0.066 mm/s
+Double_Crib_16layer_0.61m,sprinklered,0.113,0.126,0.119,4.85,0.081,830,1.646,105.6,47.9,66,1.68,NISTIR 4833 Fig 2 & 3 fit: 0.081 mm/s
+Double_Crib_16layer_0.61m,sprinklered,0.112,0.133,0.124,5.05,0.084,750,1.55,107.0,48.53,66,1.68,NISTIR 4833 Fig 2: 0.084 mm/s
+Double_Crib_16layer_0.61m,sprinklered,0.156,0.208,0.186,7.58,0.126,500,1.55,97.5,44.23,66,1.68,NISTIR 4833 Fig 2: 0.126 mm/s (-60% HRR in 60s)

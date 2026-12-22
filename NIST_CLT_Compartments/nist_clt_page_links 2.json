@@ -1,0 +1,38 @@
+{
+  "CLT_Room_Test_1-1": {
+    "page_url": "https://www.nist.gov/el/fcd/cross-laminated-timber-compartments/cltroomtest1-1",
+    "s3_links": [
+      "/fcd-s3?path=/HRR/ASSET_FILES/NRCC_CLT/data/1487257877_CLT_Room_Test_1-1.csv"
+    ]
+  },
+  "CLT_Room_Test_1-2": {
+    "page_url": "https://www.nist.gov/el/fcd/cross-laminated-timber-compartments/cltroomtest1-2",
+    "s3_links": [
+      "/fcd-s3?path=/HRR/ASSET_FILES/NRCC_CLT/data/1487904718_CLT_Room_Test_1-2.csv"
+    ]
+  },
+  "CLT_Room_Test_1-3": {
+    "page_url": "https://www.nist.gov/el/fcd/cross-laminated-timber-compartments/cltroomtest1-3",
+    "s3_links": [
+      "/fcd-s3?path=/HRR/ASSET_FILES/NRCC_CLT/data/1489674037_CLT_Room_Test_1-3.csv"
+    ]
+  },
+  "CLT_Room_Test_1-4": {
+    "page_url": "https://www.nist.gov/el/fcd/cross-laminated-timber-compartments/cltroomtest1-4",
+    "s3_links": [
+      "/fcd-s3?path=/HRR/ASSET_FILES/NRCC_CLT/data/1490104501_CLT_Room_Test_1-4.csv"
+    ]
+  },
+  "CLT_Room_Test_1-5": {
+    "page_url": "https://www.nist.gov/el/fcd/cross-laminated-timber-compartments/cltroomtest1-5",
+    "s3_links": [
+      "/fcd-s3?path=/HRR/ASSET_FILES/NRCC_CLT/data/1492091485_CLT_Room_Test_1-5.csv"
+    ]
+  },
+  "CLT_Room_Test_1-6": {
+    "page_url": "https://www.nist.gov/el/fcd/cross-laminated-timber-compartments/cltroomtest1-6",
+    "s3_links": [
+      "/fcd-s3?path=/HRR/ASSET_FILES/NRCC_CLT/data/1492523586_CLT_Room_Test_1-6.csv"
+    ]
+  }
+}
