@@ -1,0 +1,4 @@
+Num_Boxes,Fuel_Mass_kg,Peak_HRR_kW,Source
+4,38.0,150.0,Lougheed_1997_NRCC_40106_p400
+8,76.0,275.0,Lougheed_1997_NRCC_40106_p400
+12,114.0,400.0,Lougheed_1997_NRCC_40106_p400
